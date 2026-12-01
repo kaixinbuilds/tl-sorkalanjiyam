@@ -1,0 +1,2138 @@
+{
+ "meta": {
+  "course": "HTL",
+  "courseName": "உயர்தமிழ் · Higher Tamil",
+  "generated": "2026-12-01",
+  "itemCount": 182,
+  "placedInUnit": 69,
+  "schemaVersion": 1,
+  "sources": [
+   "MOE Tamil Language Syllabus (Secondary) 2021, appendices 4–5",
+   "CPDD 2021-syllabus teacher guides (unit and section placement only)",
+   "BVSS TL department idiom lists; BVSS TL PLT 2026 core-verb list"
+  ]
+ },
+ "levels": [
+  {
+   "level": "உயர்நிலை 1 · Sec 1",
+   "n": 1,
+   "units": [
+    {
+     "unit": "தொகுதி 1",
+     "code": "1A U1",
+     "book": "1A",
+     "title": "புதிய அனுபவம்",
+     "title_en": "New experiences",
+     "domain": "மாற்றம்",
+     "domain_en": "Change",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "1A U2",
+     "book": "1A",
+     "title": "அறுவடைத் திருநாள்",
+     "title_en": "Harvest festival",
+     "domain": "மரபும் பண்பாடும்",
+     "domain_en": "Heritage & culture",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "பழமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "தை பிறந்தால் வழி பிறக்கும்",
+         "type": "பழமொழி",
+         "src": "CPDD teacher guide (quoted in a lesson)",
+         "id": "TL-HTL-0042"
+        },
+        {
+         "w": "அகல உழுவதைவிட ஆழ உழு",
+         "type": "பழமொழி",
+         "src": "CPDD teacher guide (quoted in a lesson)",
+         "id": "TL-HTL-0043"
+        },
+        {
+         "w": "கரும்பு தின்னக் கூலியா?",
+         "type": "பழமொழி",
+         "src": "CPDD teacher guide (quoted in a lesson)",
+         "id": "TL-HTL-0044"
+        },
+        {
+         "w": "ஆடிப் பட்டம் தேடி விதை",
+         "type": "பழமொழி",
+         "src": "CPDD teacher guide (quoted in a lesson)",
+         "id": "TL-HTL-0045"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "1A U3",
+     "book": "1A",
+     "title": "தமிழும் நானும்",
+     "title_en": "Tamil and me",
+     "domain": "உறவுகள்",
+     "domain_en": "Relationships",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 4",
+     "code": "1A U4",
+     "book": "1A",
+     "title": "குறிக்கோள்",
+     "title_en": "Goals",
+     "domain": "வாழ்க்கைத் திறன்கள்",
+     "domain_en": "Life skills",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 1",
+     "code": "1B U1",
+     "book": "1B",
+     "title": "உடல்நலம் பேணல்",
+     "title_en": "Keeping healthy",
+     "domain": "சுகாதாரமும் உடல்நலமும்",
+     "domain_en": "Health",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "அவசரக்குடுக்கை",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 1",
+         "meaning": "எதிலும் அவசரம்",
+         "meaning_en": "Hasty",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0001"
+        },
+        {
+         "w": "ஆறப்போடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 2",
+         "meaning": "தள்ளிப்போடுதல்",
+         "meaning_en": "Delay",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0003"
+        },
+        {
+         "w": "இனிக்கப் பேசுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 3",
+         "meaning": "மற்றவர் மகிழப் பேசுதல் / ஏமாற்றுதல்",
+         "meaning_en": "Sweet talk / cheat",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0005"
+        },
+        {
+         "w": "உச்சிகுளிர்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 4",
+         "meaning": "மகிழ்ச்சியடைதல்",
+         "meaning_en": "Delightful",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0007"
+        },
+        {
+         "w": "ஓட்டம் பிடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 6",
+         "meaning": "தப்பித்தல்",
+         "meaning_en": "Escape",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0011"
+        }
+       ]
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "ஈவிரக்கம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 5",
+         "meaning": "கருணை",
+         "meaning_en": "Pity / Mercy",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0035"
+        }
+       ]
+      },
+      {
+       "component": "பழமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "நோயற்ற வாழ்வே குறைவற்ற செல்வம்",
+         "type": "பழமொழி",
+         "src": "CPDD teacher guide (quoted in a lesson)",
+         "id": "TL-HTL-0046"
+        },
+        {
+         "w": "நொறுங்கத் தின்றால் நூறு வயது",
+         "type": "பழமொழி",
+         "src": "CPDD teacher guide (quoted in a lesson)",
+         "id": "TL-HTL-0047"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "1B U2",
+     "book": "1B",
+     "title": "இணையம்",
+     "title_en": "The internet",
+     "domain": "அறிவியலும் தொழில்நுட்பமும்",
+     "domain_en": "Science & technology",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "இல்லாததும் பொல்லாததும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 14",
+         "id": "TL-HTL-0038"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "1B U3",
+     "book": "1B",
+     "title": "நீர் மேலாண்மை",
+     "title_en": "Water management",
+     "domain": "இயற்கையும் சுற்றுச்சூழலும்",
+     "domain_en": "Nature & environment",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "வாலாட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 20",
+         "meaning": "சேட்டை செய்தல்",
+         "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
+         "id": "TL-HTL-0014"
+        },
+        {
+         "w": "ஆழம் பார்த்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 21",
+         "id": "TL-HTL-0016"
+        },
+        {
+         "w": "இட்டுக்கட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 22",
+         "meaning": "இல்லாததைக் கூறுதல்",
+         "meaning_en": "Spreading rumours / Make up stories",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0018"
+        },
+        {
+         "w": "உரித்துவைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 23",
+         "meaning": "ஒரே மாதிரி இருத்தல்",
+         "meaning_en": "Similar",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0020"
+        },
+        {
+         "w": "ஒத்தூதுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 24",
+         "id": "TL-HTL-0022"
+        },
+        {
+         "w": "ஒருகை பார்த்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 25",
+         "meaning": "சவால் / திறமையைக் காட்டுதல்",
+         "meaning_en": "Challenge",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0024"
+        },
+        {
+         "w": "கக்கவைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 26",
+         "meaning": "உண்மையை வரவழைத்தல்",
+         "meaning_en": "Confess the truth",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0026"
+        }
+       ]
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "பயிர் பச்சை",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 10",
+         "meaning": "பசுமையான செடிகொடிகள்",
+         "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
+         "id": "TL-HTL-0030"
+        },
+        {
+         "w": "அழுத்தம் திருத்தம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 13",
+         "id": "TL-HTL-0036"
+        },
+        {
+         "w": "இன்பதுன்பம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 15",
+         "meaning": "மகிழ்ச்சியும் துக்கமும்",
+         "meaning_en": "Joy and sorrow",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0040"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "அலகு அடையாளம் காணப்படவில்லை · Unit not identified",
+     "book": "",
+     "title": "",
+     "components": [
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "செவிசாய்த்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 14",
+         "meaning": "கவனமாகக் கேட்டல்",
+         "meaning_en": "Heed",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0002",
+         "note": "Named in more than one unit: 1B U1, 1B U3"
+        },
+        {
+         "w": "தட்டிக் கழித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 15",
+         "meaning": "பொறுப்பை ஏற்றுக்கொள்ளாமை",
+         "meaning_en": "Refuse",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0004",
+         "note": "Named in more than one unit: 1B U1, 1B U3"
+        },
+        {
+         "w": "தட்டிக் கேட்டல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 16",
+         "meaning": "கண்டித்தல்",
+         "meaning_en": "Confront/ Question",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0006",
+         "note": "Named in more than one unit: 1B U1, 1B U3"
+        },
+        {
+         "w": "தட்டிக் கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 17",
+         "meaning": "பாராட்டுதல்",
+         "meaning_en": "Encourage",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0008",
+         "note": "Named in more than one unit: 1B U1, 1B U3"
+        },
+        {
+         "w": "ஒற்றைக்காலில் நிற்றல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 5",
+         "meaning": "பிடிவாதம்",
+         "meaning_en": "Stubborn",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0009"
+        },
+        {
+         "w": "தட்டிப் பறித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 18",
+         "meaning": "அபகரித்தல்",
+         "meaning_en": "Snatching",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0010",
+         "note": "Named in more than one unit: 1B U1, 1B U3"
+        },
+        {
+         "w": "வாயைக் கட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 19",
+         "meaning": "உணவு முறையில் கட்டுப்பாடு",
+         "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
+         "id": "TL-HTL-0012",
+         "note": "Named in more than one unit: 1B U1, 1B U3"
+        },
+        {
+         "w": "ஓட்டைக்கை",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 7",
+         "meaning": "செலவாளி",
+         "meaning_en": "Spend thrift",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0013",
+         "note": "Named in more than one unit: 1A U3, 1B U1"
+        },
+        {
+         "w": "ஓட்டைவாய்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 8",
+         "meaning": "ரகசியத்தைக் காப்பாற்றாமை",
+         "meaning_en": "Unable to keep secrets",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0015",
+         "note": "Named in more than one unit: 1A U3, 1B U1"
+        },
+        {
+         "w": "கம்பிநீட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 9",
+         "meaning": "யாருக்கும் தெரியாமல் தப்பித்தல்",
+         "meaning_en": "Deceive",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0017",
+         "note": "Named in more than one unit: 1A U3, 1B U1"
+        },
+        {
+         "w": "கரைத்துக் குடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 10",
+         "meaning": "அனைத்தையும் நன்றாக அறிதல்",
+         "meaning_en": "Know by heart",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0019",
+         "note": "Named in more than one unit: 1A U3, 1B U1"
+        },
+        {
+         "w": "காட்டிக் கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 11",
+         "meaning": "மற்றவரை மாட்டிவிடுதல்",
+         "meaning_en": "Sabotage",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0021",
+         "note": "Named in more than one unit: 1A U3, 1B U1"
+        },
+        {
+         "w": "கொட்டமடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 12",
+         "meaning": "சந்தோஷமாக) அரட்டையடித்தல்",
+         "meaning_en": "Nuisance",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0023",
+         "note": "Named in more than one unit: 1A U3, 1B U1"
+        },
+        {
+         "w": "சிட்டாய்ப் பறத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 13",
+         "meaning": "விரைவாகச் செல்லுதல்",
+         "meaning_en": "Dash",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0025",
+         "note": "Named in more than one unit: 1B U1, 1B U3"
+        }
+       ]
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "அடக்கவொடுக்கம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 1",
+         "meaning": "மரியாதையாக நடந்துகொள்ளுதல்",
+         "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
+         "id": "TL-HTL-0027"
+        },
+        {
+         "w": "தானதர்மம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 9",
+         "meaning": "பிறர்க்குச் செய்யும் உதவி",
+         "meaning_en": "Donate",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0028"
+        },
+        {
+         "w": "அறக்கப் பறக்க",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 2",
+         "meaning": "அவசரமாக",
+         "meaning_en": "Hasty",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0029"
+        },
+        {
+         "w": "ஆடாமல் அசையாமல்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 3",
+         "meaning": "நிலையாக, சிலைபோல நிற்றல்",
+         "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
+         "id": "TL-HTL-0031"
+        },
+        {
+         "w": "பழக்கவழக்கம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 11",
+         "meaning": "தொடர்ந்து பின்பற்றப்படும் பழக்கம்",
+         "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
+         "id": "TL-HTL-0032",
+         "note": "Named in more than one unit: 1B U2, 1B U3"
+        },
+        {
+         "w": "ஆற அமர",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 4",
+         "meaning": "நிதானமாக",
+         "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
+         "id": "TL-HTL-0033",
+         "note": "Named in more than one unit: 1B U1, 1B U3"
+        },
+        {
+         "w": "மேளதாளம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 12",
+         "meaning": "இசை (சந்தோஷம்",
+         "meaning_en": "Musical Instruments / Joyous music",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0034",
+         "note": "Named in more than one unit: 1B U2, 1B U3"
+        },
+        {
+         "w": "ஏழை எளியவர்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 6",
+         "meaning": "வறுமையில் வாடுபவர்",
+         "meaning_en": "Poor / Pauper",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0037"
+        },
+        {
+         "w": "ஓட்டை உடைசல்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 7",
+         "meaning": "வீட்டில் உள்ள தேவையற்ற பழுதான பொருள்கள்",
+         "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
+         "id": "TL-HTL-0039"
+        },
+        {
+         "w": "சட்டதிட்டம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 8",
+         "meaning": "கட்டுப்பாடு",
+         "meaning_en": "Law and order",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0041"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "guide": true
+  },
+  {
+   "level": "உயர்நிலை 2 · Sec 2",
+   "n": 2,
+   "units": [
+    {
+     "unit": "தொகுதி 1",
+     "code": "2A U1",
+     "book": "2A",
+     "title": "நட்பு",
+     "title_en": "Friendship",
+     "domain": "உறவுகள்",
+     "domain_en": "Relationships",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கைகூடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 30",
+         "meaning": "நிறைவேறுதல்",
+         "meaning_en": "Fullfil",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0054"
+        },
+        {
+         "w": "கைகொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 31",
+         "meaning": "உதவி செய்தல்",
+         "meaning_en": "Help",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0056"
+        },
+        {
+         "w": "கையைக் கடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 33",
+         "meaning": "நஷ்டமடைதல்",
+         "meaning_en": "Loss",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0060"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "2A U2",
+     "book": "2A",
+     "title": "பொழுதுபோக்கு",
+     "title_en": "Hobbies",
+     "domain": "பொழுதுபோக்கும் கலைகளும்",
+     "domain_en": "Leisure & arts",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "ஒட்டி உலர்ந்து",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 18",
+         "meaning": "வற்றி / மெலிந்து",
+         "meaning_en": "Thin / Skinny",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0079"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "2A U3",
+     "book": "2A",
+     "title": "சுற்றுச்சூழல் பாதுகாப்பு",
+     "title_en": "Protecting the environment",
+     "domain": "இயற்கையும் சுற்றுச்சூழலும்",
+     "domain_en": "Nature & environment",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 4",
+     "code": "2A U4",
+     "book": "2A",
+     "title": "பண்பாட்டு நெறிகளும் விழுமியங்களும்",
+     "title_en": "Cultural norms and values",
+     "domain": "மரபும் பண்பாடும்",
+     "domain_en": "Heritage & culture",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "ஓய்வு ஒழிச்சல்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 19",
+         "id": "TL-HTL-0081"
+        },
+        {
+         "w": "கூச்சல் குழப்பம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 21",
+         "meaning": "தேவையற்ற சத்தம்",
+         "meaning_en": "Too noisy",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0085"
+        },
+        {
+         "w": "பேரும் புகழும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 22",
+         "id": "TL-HTL-0087"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 1",
+     "code": "2B U1",
+     "book": "2B",
+     "title": "நேற்று இன்று நாளை",
+     "title_en": "Yesterday, today, tomorrow",
+     "domain": "அறிவியலும் தொழில்நுட்பமும்",
+     "domain_en": "Science & technology",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "மனக்கோட்டை",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 40",
+         "id": "TL-HTL-0074"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "2B U2",
+     "book": "2B",
+     "title": "நிதியறிவு",
+     "title_en": "Financial literacy",
+     "domain": "வாழ்க்கைத் திறன்கள்",
+     "domain_en": "Life skills",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "ஊரும் பேரும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 27",
+         "meaning": "அறிமுகம் / தெரிந்த",
+         "meaning_en": "Identity",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0082"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "2B U3",
+     "book": "2B",
+     "title": "இளைஞர்களும் சமூகமும்",
+     "title_en": "Youth and society",
+     "domain": "சமூகமும் நாடும்",
+     "domain_en": "Society & nation",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "அலகு அடையாளம் காணப்படவில்லை · Unit not identified",
+     "book": "",
+     "title": "",
+     "components": [
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கதைகட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 27",
+         "meaning": "இல்லாததைச் சொல்லுதல்",
+         "meaning_en": "Make up story",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0048"
+        },
+        {
+         "w": "மனந்திறத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 41",
+         "id": "TL-HTL-0049"
+        },
+        {
+         "w": "காதுகுத்துதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 28",
+         "meaning": "ஏமாற்றுதல்",
+         "meaning_en": "Cheat",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0050"
+        },
+        {
+         "w": "மெய்ம்மறத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 42",
+         "id": "TL-HTL-0051"
+        },
+        {
+         "w": "காலில் விழுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 29",
+         "id": "TL-HTL-0052"
+        },
+        {
+         "w": "அள்ளிக் கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 43",
+         "id": "TL-HTL-0053"
+        },
+        {
+         "w": "அள்ளியிறைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 44",
+         "meaning": "அதிகம் (வீண்) செலவு செய்தல்",
+         "meaning_en": "Spending lots of money",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0055"
+        },
+        {
+         "w": "இடங்கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 45",
+         "meaning": "வழி விடுதல்/ செல்லம் கொடுத்தல்",
+         "meaning_en": "Give way",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0057"
+        },
+        {
+         "w": "கைவிரித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 32",
+         "id": "TL-HTL-0058"
+        },
+        {
+         "w": "இடித்துரைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 46",
+         "meaning": "கண்டித்து அறிவுரை கூறுதல்",
+         "meaning_en": "Advise",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0059"
+        },
+        {
+         "w": "இரண்டுபடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 47",
+         "meaning": "பிளவு படுதல் / அதிக சத்தமிடுதல்",
+         "meaning_en": "Split / Too noisy",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0061"
+        },
+        {
+         "w": "சொல்லிக் காட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 34",
+         "id": "TL-HTL-0062"
+        },
+        {
+         "w": "இழுக்கடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 48",
+         "id": "TL-HTL-0063"
+        },
+        {
+         "w": "தலையாட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 35",
+         "id": "TL-HTL-0064"
+        },
+        {
+         "w": "எடுத்தெறிதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 49",
+         "id": "TL-HTL-0065"
+        },
+        {
+         "w": "தலையிடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 36",
+         "meaning": "ஒரு காரியத்தில் ஈடுபடுதல்",
+         "meaning_en": "Interfere",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0066"
+        },
+        {
+         "w": "ஓடியாடிப் பார்த்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 50",
+         "meaning": "பெரும் முயற்சி செய்தல்",
+         "meaning_en": "Hardworking",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0067"
+        },
+        {
+         "w": "நோட்டம் பார்த்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 37",
+         "id": "TL-HTL-0068"
+        },
+        {
+         "w": "கண்ணை மறைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 51",
+         "id": "TL-HTL-0069"
+        },
+        {
+         "w": "பம்பரமாகச் சுழலுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 38",
+         "meaning": "விரைவாகச் செய்தல்/ அதிக முயற்சி செய்தல்",
+         "meaning_en": "Fast/ Hard working",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0070"
+        },
+        {
+         "w": "கண் பிதுங்குதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 52",
+         "id": "TL-HTL-0071"
+        },
+        {
+         "w": "பின்வாங்குதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 39",
+         "meaning": "திரும்பப் பெறுதல்",
+         "meaning_en": "Withdraw",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0072"
+        },
+        {
+         "w": "கண்மூடித்தனம்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 53",
+         "meaning": "குருட்டுத்தனம்/ சிந்திக்காமல் செயல்படுதல்",
+         "meaning_en": "Blindly",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0073"
+        }
+       ]
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "ஊண் உறக்கம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 16",
+         "id": "TL-HTL-0075"
+        },
+        {
+         "w": "வாடி வதங்கி",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 24",
+         "id": "TL-HTL-0076",
+         "note": "Named in more than one unit: 2A U4, 2B U2"
+        },
+        {
+         "w": "ஏனோ தானோ",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 17",
+         "id": "TL-HTL-0077",
+         "note": "Named in more than one unit: 2A U2, 2A U4"
+        },
+        {
+         "w": "வாட்டசாட்டம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 25",
+         "meaning": "நல்ல உடலமைப்பு",
+         "meaning_en": "Trim & fit",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0078"
+        },
+        {
+         "w": "இளைத்து களைத்து",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 26",
+         "id": "TL-HTL-0080"
+        },
+        {
+         "w": "குறுக்கும் நெடுக்கும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 20",
+         "meaning": "தாறுமாறாக / ஒழுங்கில்லாமல்",
+         "meaning_en": "Cross",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0083"
+        },
+        {
+         "w": "எதிரும் புதிரும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 28",
+         "meaning": "எதிர்மறை / நேர்மாறாக",
+         "meaning_en": "Differently/ Going against",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0084"
+        },
+        {
+         "w": "ஏட்டிக்குப் போட்டி",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 29",
+         "meaning": "எதிர்மறை / எதிர்த்துப் பேசுதல்",
+         "meaning_en": "Talk back",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0086"
+        },
+        {
+         "w": "கண்டதையும் கேட்டதையும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 30",
+         "id": "TL-HTL-0088"
+        },
+        {
+         "w": "வற்றி வறண்டு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 23",
+         "id": "TL-HTL-0089"
+        },
+        {
+         "w": "மேடு பள்ளம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 31",
+         "id": "TL-HTL-0090"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "guide": true
+  },
+  {
+   "level": "உயர்நிலை 3 · Sec 3",
+   "n": 3,
+   "units": [
+    {
+     "unit": "தொகுதி 1",
+     "code": "U1",
+     "book": "3",
+     "title": "கலைகள்",
+     "title_en": "The arts",
+     "domain": "பொழுதுபோக்கும் கலைகளும்",
+     "domain_en": "Leisure & arts",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கிள்ளுக்கீரை",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 55",
+         "id": "TL-HTL-0093"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "U2",
+     "book": "3",
+     "title": "நானும் என் உறவுகளும்",
+     "title_en": "Me and my relationships",
+     "domain": "உறவுகள்",
+     "domain_en": "Relationships",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கனவோ நனவோ",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 32",
+         "meaning": "ஆச்சிரியமடைதல்",
+         "meaning_en": "Unbelievable",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0118"
+        },
+        {
+         "w": "சாடை மாடை",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 34",
+         "meaning": "மறைமுகமாக",
+         "meaning_en": "Indirectly",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0122"
+        },
+        {
+         "w": "சீராட்டிப் பாராட்டி",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 35",
+         "meaning": "அன்பு செலுத்தி",
+         "meaning_en": "Care and concern, loving",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0124"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "U3",
+     "book": "3",
+     "title": "தலைமைத்துவப் பண்புகள்",
+     "title_en": "Leadership qualities",
+     "domain": "வாழ்க்கைத் திறன்கள்",
+     "domain_en": "Life skills",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 4",
+     "code": "U4",
+     "book": "3",
+     "title": "இயற்கையோடு இயைந்த வாழ்க்கை",
+     "title_en": "Living in harmony with nature",
+     "domain": "இயற்கையும் சுற்றுச்சூழலும்",
+     "domain_en": "Nature",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "ஈடு இணை",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 41",
+         "meaning": "சமம்",
+         "meaning_en": "Comparable",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0119"
+        },
+        {
+         "w": "ஏற்ற தாழ்வு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 42",
+         "id": "TL-HTL-0121"
+        },
+        {
+         "w": "நடை உடை",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 37",
+         "id": "TL-HTL-0128"
+        },
+        {
+         "w": "போரும் பூசலும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 38",
+         "meaning": "சண்டையும் சச்சரவும்",
+         "meaning_en": "War & conflict",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0130"
+        },
+        {
+         "w": "வம்பு தும்பு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 39",
+         "meaning": "சண்டை சச்சரவு",
+         "meaning_en": "Fight / Conflict",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0132"
+        },
+        {
+         "w": "வரவு செலவு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 40",
+         "meaning": "வருவாயும் செலவும்",
+         "meaning_en": "Income & Expenditure",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0134"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 5",
+     "code": "U5",
+     "book": "3",
+     "title": "தமிழர் வாழ்வியல்",
+     "title_en": "The Tamil way of life",
+     "domain": "மரபும் பண்பாடும்",
+     "domain_en": "Heritage & culture",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 6",
+     "code": "U6",
+     "book": "3",
+     "title": "மனநலம் பேணல்",
+     "title_en": "Mental well-being",
+     "domain": "சுகாதாரமும் உடல்நலமும்",
+     "domain_en": "Health",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "சொத்து சுகம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 43",
+         "meaning": "செல்வம், உடைமைகள்",
+         "meaning_en": "Properties",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0123"
+        },
+        {
+         "w": "கங்கு கரை",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 44",
+         "meaning": "எல்லையில்லை",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0125"
+        },
+        {
+         "w": "பட்டம் பதவி",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 46",
+         "meaning": "படிப்பும் நல்ல வேலையும்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0129"
+        },
+        {
+         "w": "விருப்பு வெறுப்பு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 48",
+         "meaning": "விரும்புவதும் வெறுப்பதும்",
+         "meaning_en": "Likes & Dislikes",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0133"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 7",
+     "code": "U7",
+     "book": "3",
+     "title": "தமிழும் உலகமும்",
+     "title_en": "Tamil and the world",
+     "domain": "உலகமும் நாமும்",
+     "domain_en": "The world and us",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "அலகு அடையாளம் காணப்படவில்லை · Unit not identified",
+     "book": "",
+     "title": "",
+     "components": [
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கழித்துக் கட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 54",
+         "meaning": "நீக்குதல்",
+         "meaning_en": "Get rid",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0091"
+        },
+        {
+         "w": "ஈடுகட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 68",
+         "meaning": "சரி செய்தல்",
+         "meaning_en": "Make up",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0092"
+        },
+        {
+         "w": "ஈடேறுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 69",
+         "meaning": "நிறைவேறுதல்",
+         "meaning_en": "Fullfil",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0094"
+        },
+        {
+         "w": "கைகழுவுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 56",
+         "meaning": "விட்டு விடுதல் / ஒதுக்கி விடுதல்",
+         "meaning_en": "Get rid",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0095"
+        },
+        {
+         "w": "உயிரைக் கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 70",
+         "meaning": "மிகுந்த ஈடுபாட்டுடன் ஒரு செயலைச் செய்தல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0096"
+        },
+        {
+         "w": "கைநனைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 57",
+         "meaning": "சாப்பிடுதல்",
+         "meaning_en": "Eating",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0097"
+        },
+        {
+         "w": "உலைவைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 71",
+         "meaning": "கேடு விளைவித்தல், ஆபத்து உண்டாக்குதல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0098"
+        },
+        {
+         "w": "தலைமுழுகுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 58",
+         "id": "TL-HTL-0099"
+        },
+        {
+         "w": "குழிபறித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 72",
+         "meaning": "கேடு விளைவித்தல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0100"
+        },
+        {
+         "w": "தலைமேற்கொள்ளுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 59",
+         "meaning": "பொறுப்பை ஏற்றுக்கொள்ளுதல்",
+         "meaning_en": "Take charge",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0101"
+        },
+        {
+         "w": "மட்டந்தட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 73",
+         "meaning": "அடுத்தவரைத் தாழ்த்துதல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0102"
+        },
+        {
+         "w": "தலையெடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 60",
+         "meaning": "முன்னேற்றம் அடைதல்",
+         "meaning_en": "Progress / Development",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0103"
+        },
+        {
+         "w": "தலைமறைவு",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 74",
+         "meaning": "மறைந்து வாழும் நிலை",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0104"
+        },
+        {
+         "w": "நட்டாற்றில் விடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 61",
+         "id": "TL-HTL-0105"
+        },
+        {
+         "w": "திக்குமுக்காடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 75",
+         "meaning": "திண்டாட்டம்/ செய்வதறியாது நிற்றல்",
+         "meaning_en": "Not knowing what to do/ scared",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0106"
+        },
+        {
+         "w": "முகங்கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 62",
+         "id": "TL-HTL-0107"
+        },
+        {
+         "w": "நெஞ்சைப் பிளத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 76",
+         "meaning": "கடுமையான துயரத்தால் மனம் வருந்துதல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0108"
+        },
+        {
+         "w": "நொடித்துப் போதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 63",
+         "meaning": "நஷ்டமடைதல்",
+         "meaning_en": "Loss",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0109"
+        },
+        {
+         "w": "புளிப்புத் தட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 77",
+         "meaning": "பிடிக்காமல் போதல்",
+         "meaning_en": "Get tired of it / Loss of interest",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0110"
+        },
+        {
+         "w": "பழிவாங்குதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 64",
+         "meaning": "பழி தீர்த்தல்",
+         "meaning_en": "Revenge",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0111"
+        },
+        {
+         "w": "பூசி மெழுகுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 78",
+         "meaning": "ஒன்றை மறைக்க முயலுதல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0112"
+        },
+        {
+         "w": "வலைவீசுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 65",
+         "id": "TL-HTL-0113"
+        },
+        {
+         "w": "பேச்சுக் கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 79",
+         "meaning": "இடையூறு செய்தல்",
+         "meaning_en": "Interrupt",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0114"
+        },
+        {
+         "w": "வெட்டிப்பேச்சு",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 66",
+         "meaning": "வீண்பேச்சு",
+         "meaning_en": "Trash-talk",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0115"
+        },
+        {
+         "w": "முதுகில் குத்துதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 80",
+         "meaning": "நம்பிகைத் துரோகம் செய்த",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0116"
+        },
+        {
+         "w": "இடுப்பொடிதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 67",
+         "meaning": "உடல் வருந்தும் அளவிற்கு வேலைசெய்தல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0117"
+        }
+       ]
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கையுங்களவும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 33",
+         "id": "TL-HTL-0120"
+        },
+        {
+         "w": "சீரும் சிறப்பும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 36",
+         "meaning": "புகழுடன்",
+         "meaning_en": "Familiar",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0126"
+        },
+        {
+         "w": "நெளிவு சுளிவு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 45",
+         "meaning": "நுணுக்கங்களை அறிந்து செயல்படுதல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0127"
+        },
+        {
+         "w": "முட்டி மோதி",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 47",
+         "meaning": "இடித்துத் தள்ளுதல்",
+         "meaning_src": "Idioms and Phrases 4 Express List.docx",
+         "id": "TL-HTL-0131"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "guide": true
+  },
+  {
+   "level": "உயர்நிலை 4 · Sec 4",
+   "n": 4,
+   "units": [
+    {
+     "unit": "தொகுதி 1",
+     "code": "U1",
+     "book": "4",
+     "title": "உரிமைகளும் கடமைகளும்",
+     "title_en": "Rights and duties",
+     "domain": "உறவுகள்",
+     "domain_en": "Relationships",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "U2",
+     "book": "4",
+     "title": "பாரம்பரியமும் பழக்கவழக்கங்களும்",
+     "title_en": "Traditions and customs",
+     "domain": "மரபும் பண்பாடும்",
+     "domain_en": "Heritage & culture",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "அரிய பெரிய",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 49",
+         "id": "TL-HTL-0167"
+        },
+        {
+         "w": "ஆடை அணி",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 50",
+         "id": "TL-HTL-0169"
+        },
+        {
+         "w": "எலும்பும் தோலும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 51",
+         "id": "TL-HTL-0171"
+        },
+        {
+         "w": "ஏச்சுப் பேச்சு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 52",
+         "id": "TL-HTL-0173"
+        },
+        {
+         "w": "ஏற இறங்க",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 53",
+         "id": "TL-HTL-0175"
+        },
+        {
+         "w": "கணக்கு வழக்கு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 54",
+         "id": "TL-HTL-0177"
+        },
+        {
+         "w": "கண்ணீரும் கம்பலையும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 55",
+         "meaning": "ஆழ்ந்த துயரம்",
+         "meaning_en": "In tears",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0179"
+        },
+        {
+         "w": "காரசாரம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 56",
+         "id": "TL-HTL-0181"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "U3",
+     "book": "4",
+     "title": "நாட்டுருவாக்கம்",
+     "title_en": "Nation-building",
+     "domain": "சமூகமும் நாடும்",
+     "domain_en": "Society & nation",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கைப்பாவை",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 89",
+         "id": "TL-HTL-0151"
+        },
+        {
+         "w": "கிணற்றுத்தவளை",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 96",
+         "id": "TL-HTL-0165"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 4",
+     "code": "U4",
+     "book": "4",
+     "title": "தொழில்முனைப்பு",
+     "title_en": "Entrepreneurship",
+     "domain": "வாழ்க்கைத் திறன்கள்",
+     "domain_en": "Life skills",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "குப்பை கூளம்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 57",
+         "meaning": "தேவையற்ற பொருள்",
+         "meaning_en": "Trash / Garbage /Litter",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0168"
+        },
+        {
+         "w": "பொய்யும் புரட்டும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 58",
+         "id": "TL-HTL-0170"
+        },
+        {
+         "w": "சூது வாது",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 59",
+         "id": "TL-HTL-0172"
+        },
+        {
+         "w": "தப்பும் தவறும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 60",
+         "meaning": "தவறு",
+         "meaning_en": "Mistakes",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0174"
+        },
+        {
+         "w": "நகை நட்டு",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 61",
+         "meaning": "ஆபரணங்கள்",
+         "meaning_en": "Jewellery / ornaments",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0176"
+        },
+        {
+         "w": "நரை திரை",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 62",
+         "id": "TL-HTL-0178"
+        },
+        {
+         "w": "மண்ணும் விண்ணும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 63",
+         "id": "TL-HTL-0180"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 5",
+     "code": "U5",
+     "book": "4",
+     "title": "ஆக்கமும் வளர்ச்சியும்",
+     "title_en": "Creation and progress",
+     "domain": "அறிவியலும் தொழில்நுட்பமும்",
+     "domain_en": "Science & technology",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கூழைக்கும்பிடு",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 97",
+         "id": "TL-HTL-0136"
+        },
+        {
+         "w": "பகற்கொள்ளை",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 102",
+         "id": "TL-HTL-0146"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 6",
+     "code": "U6",
+     "book": "4",
+     "title": "புத்தம் புது பூமி",
+     "title_en": "A brand-new Earth",
+     "domain": "உலகமும் நாமும்",
+     "domain_en": "The world and us",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "நீலிக்கண்ணீர்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 108",
+         "id": "TL-HTL-0158"
+        },
+        {
+         "w": "வயிற்றெரிச்சல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 109",
+         "id": "TL-HTL-0160"
+        },
+        {
+         "w": "வாய்ப்பந்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 111",
+         "id": "TL-HTL-0164"
+        },
+        {
+         "w": "வெளுத்து வாங்குதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 112",
+         "id": "TL-HTL-0166"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "அலகு அடையாளம் காணப்படவில்லை · Unit not identified",
+     "book": "",
+     "title": "",
+     "components": [
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "அசை போடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 81",
+         "id": "TL-HTL-0135"
+        },
+        {
+         "w": "அடிபணிதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 82",
+         "id": "TL-HTL-0137"
+        },
+        {
+         "w": "கொடிகட்டி வாழ்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 98",
+         "id": "TL-HTL-0138"
+        },
+        {
+         "w": "அள்ளிக் குவித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 83",
+         "id": "TL-HTL-0139"
+        },
+        {
+         "w": "சரிக்கட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 99",
+         "id": "TL-HTL-0140"
+        },
+        {
+         "w": "ஆணித்தரம்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 84",
+         "meaning": "உறுதி",
+         "meaning_en": "Firmly",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0141"
+        },
+        {
+         "w": "சூளுரைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 100",
+         "meaning": "சபதம் செய்தல்",
+         "meaning_en": "Challenge",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0142"
+        },
+        {
+         "w": "ஆலாப் பறத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 85",
+         "id": "TL-HTL-0143"
+        },
+        {
+         "w": "சூறையாடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 101",
+         "meaning": "கொள்ளையடித்தல்",
+         "meaning_en": "Looting",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0144"
+        },
+        {
+         "w": "வாகைசூடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 86",
+         "id": "TL-HTL-0145"
+        },
+        {
+         "w": "தலைக்கேறுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 87",
+         "id": "TL-HTL-0147"
+        },
+        {
+         "w": "பஞ்சாய்ப் பறத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 103",
+         "id": "TL-HTL-0148"
+        },
+        {
+         "w": "கரைகண்டவர்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 88",
+         "meaning": "நிபுணர், திறமைசாலி",
+         "meaning_en": "Expert",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0149"
+        },
+        {
+         "w": "பட்டுத்தேறுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 104",
+         "id": "TL-HTL-0150"
+        },
+        {
+         "w": "பல்லைக் காட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 105",
+         "id": "TL-HTL-0152"
+        },
+        {
+         "w": "எதிர்நீச்சல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 90",
+         "id": "TL-HTL-0153",
+         "note": "Named in more than one unit: 4 U3, 4 U4"
+        },
+        {
+         "w": "பெயர் பொறித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 106",
+         "meaning": "பெயரைப் பதித்தல்/ புகழ் பெறுதல்",
+         "meaning_en": "Engrave / Make history",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0154"
+        },
+        {
+         "w": "பல்லைப் பிடுங்குதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 91",
+         "id": "TL-HTL-0155"
+        },
+        {
+         "w": "மலையேறிவிடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 107",
+         "id": "TL-HTL-0156"
+        },
+        {
+         "w": "கங்கணங்கட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 92",
+         "id": "TL-HTL-0157"
+        },
+        {
+         "w": "கரிபூசுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 93",
+         "id": "TL-HTL-0159"
+        },
+        {
+         "w": "கரையேறுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 94",
+         "meaning": "முன்னேற்றம் அடைதல்",
+         "meaning_en": "Development / Progress",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0161"
+        },
+        {
+         "w": "வயிற்றிலடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 110",
+         "id": "TL-HTL-0162"
+        },
+        {
+         "w": "காதுகொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "TL syllabus 2021, appendix 4 no. 95",
+         "id": "TL-HTL-0163"
+        }
+       ]
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "மப்பும் மந்தாரமும்",
+         "type": "இணைமொழி",
+         "src": "TL syllabus 2021, appendix 5 no. 64",
+         "meaning": "கருமேகம்",
+         "meaning_en": "Cloudy",
+         "meaning_src": "Idioms Sec1-4 (Express) Tamil Sudar Syllabus.doc",
+         "id": "TL-HTL-0182"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "guide": true
+  }
+ ]
+}

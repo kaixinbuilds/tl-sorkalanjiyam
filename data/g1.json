@@ -1,0 +1,1610 @@
+{
+ "meta": {
+  "course": "G1",
+  "courseName": "அடிப்படைத் தமிழ் · G1 (Basic Tamil)",
+  "generated": "2026-12-01",
+  "itemCount": 116,
+  "placedInUnit": 66,
+  "schemaVersion": 1,
+  "sources": [
+   "MOE Tamil Language Syllabus (Secondary) 2021, appendices 4–5",
+   "CPDD 2021-syllabus teacher guides (unit and section placement only)",
+   "BVSS TL department idiom lists; BVSS TL PLT 2026 core-verb list"
+  ]
+ },
+ "levels": [
+  {
+   "level": "உயர்நிலை 1 · Sec 1",
+   "n": 1,
+   "units": [
+    {
+     "unit": "தொகுதி 1",
+     "code": "1A U1",
+     "book": "1A",
+     "title": "புதிய தொடக்கம்",
+     "title_en": "New beginnings",
+     "domain": "மாற்றம்",
+     "domain_en": "Change",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "அவசரக்குடுக்கை",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0001",
+         "meaning": "எதிலும் அவசரம்"
+        },
+        {
+         "w": "ஆறப்போடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0002",
+         "meaning": "தள்ளிப்போடுதல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "1A U2",
+     "book": "1A",
+     "title": "அறுவடைத் திருநாள்",
+     "title_en": "Harvest festival",
+     "domain": "மரபும் பண்பாடும்",
+     "domain_en": "Heritage & culture",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "அறக்கப் பறக்க",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0008",
+         "meaning": "அவசரமாக"
+        },
+        {
+         "w": "ஆற அமர",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0010",
+         "meaning": "நிதானமாக"
+        },
+        {
+         "w": "பேரும் புகழும்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0013"
+        }
+       ]
+      },
+      {
+       "component": "பழமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "தை பிறந்தால் வழி பிறக்கும்",
+         "type": "பழமொழி",
+         "src": "CPDD teacher guide (quoted in a lesson)",
+         "id": "TL-G1-0014"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "1A U3",
+     "book": "1A",
+     "title": "தமிழும் நானும்",
+     "title_en": "Tamil and me",
+     "domain": "உறவுகள்",
+     "domain_en": "Relationships",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "இனிக்கப் பேசுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0003",
+         "meaning": "மற்றவர் மகிழப் பேசுதல் / ஏமாற்றுதல்"
+        },
+        {
+         "w": "உச்சிகுளிர்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0004",
+         "meaning": "மகிழ்ச்சியடைதல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 4",
+     "code": "1A U4",
+     "book": "1A",
+     "title": "வாழ்க்கைத்திறன்",
+     "title_en": "Life skills",
+     "domain": "பண்புநலன்",
+     "domain_en": "Character",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "அடக்கவொடுக்கம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0007",
+         "meaning": "மரியாதையாக நடந்துகொள்ளுதல்"
+        },
+        {
+         "w": "ஆடாமல் அசையாமல்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0009",
+         "meaning": "நிலையாக, சிலைபோல நிற்றல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 1",
+     "code": "1B U1",
+     "book": "1B",
+     "title": "உடல்நலம் பேணல்",
+     "title_en": "Keeping healthy",
+     "domain": "சுகாதாரமும் உடல்நலமும்",
+     "domain_en": "Health",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "ஒற்றைக்காலில் நிற்றல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0005",
+         "meaning": "பிடிவாதம்"
+        },
+        {
+         "w": "ஓட்டம் பிடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0006",
+         "meaning": "தப்பித்தல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "1B U2",
+     "book": "1B",
+     "title": "",
+     "title_en": "",
+     "domain": "",
+     "domain_en": "",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "ஈவிரக்கம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0011",
+         "meaning": "கருணை"
+        },
+        {
+         "w": "ஏழை எளியவர்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0012",
+         "meaning": "வறுமையில் வாடுபவர்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "1B U3",
+     "book": "1B",
+     "title": "நீர் மேலாண்மை",
+     "title_en": "Water management",
+     "domain": "இயற்கையும் சுற்றுச்சூழலும்",
+     "domain_en": "Nature & environment",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "PLT",
+     "book": "BVSS",
+     "title": "50 அடிப்படை வினைச்சொற்கள் · 50 core verbs (school-made)",
+     "when": "Sec 1–2, G1/G2. Piloted with Sec 2 G1/G2 in 2026; planned for Sec 1 in 2027. Not tied to a textbook unit.",
+     "components": [
+      {
+       "component": "Home & daily routine",
+       "status": "listed",
+       "words": [
+        {
+         "w": "போ",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Go",
+         "example": "நான் வீட்டுக்குப் போனேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0015"
+        },
+        {
+         "w": "சாப்பிடு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Eat",
+         "example": "நான் பழம் சாப்பிட்டேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0016"
+        },
+        {
+         "w": "குடி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Drink",
+         "example": "நான் பால் குடித்தேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0017"
+        },
+        {
+         "w": "தூங்கு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Sleep",
+         "example": "நான் இரவில் தூங்கினேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0018"
+        },
+        {
+         "w": "எழு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Wake up / Get up",
+         "example": "நான் காலையில் எழுந்தேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0019"
+        },
+        {
+         "w": "குளி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Bathe",
+         "example": "நான் காலையில் குளித்தேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0020"
+        },
+        {
+         "w": "மடி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Fold",
+         "example": "நான் ஆடையை மடித்தேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0021"
+        },
+        {
+         "w": "பயப்படு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Be afraid",
+         "example": "நான் பூனைக்குப் பயந்தேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0022"
+        },
+        {
+         "w": "தேடு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Search / Look for",
+         "example": "நான் சாவியைத் தேடினேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0023"
+        },
+        {
+         "w": "திற",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Open",
+         "example": "நான் கதவைத் திறந்தேன்",
+         "group": "Home & daily routine",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0024"
+        }
+       ]
+      },
+      {
+       "component": "School & classroom",
+       "status": "listed",
+       "words": [
+        {
+         "w": "வா",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Come",
+         "example": "நான் பள்ளிக்கு வந்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0025"
+        },
+        {
+         "w": "செய்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Do",
+         "example": "நான் வீட்டுப்பாடத்தைச் செய்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0026"
+        },
+        {
+         "w": "உட்கார்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Sit",
+         "example": "நான் நாற்காலியில் உட்கார்ந்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0027"
+        },
+        {
+         "w": "நில்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Stand",
+         "example": "நான் வரிசையில் நின்றேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0028"
+        },
+        {
+         "w": "படி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Read / Study",
+         "example": "நான் புத்தகம் படித்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0029"
+        },
+        {
+         "w": "எழுது",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Write",
+         "example": "நான் கட்டுரை  எழுதினேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0030"
+        },
+        {
+         "w": "கேள்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Ask / Listen",
+         "example": "நான் கேள்வி கேட்டேன் / நான் பாடல் கேட்டேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0031"
+        },
+        {
+         "w": "பேசு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Speak",
+         "example": "நான் தமிழில் பேசினேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0032"
+        },
+        {
+         "w": "பார்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "See / Look",
+         "example": "நான் படத்தைப் பார்த்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0033"
+        },
+        {
+         "w": "கொடு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Give",
+         "example": "நான் பேனாவைக் கொடுத்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0034"
+        },
+        {
+         "w": "வாங்கு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Buy / Receive",
+         "example": "நான்  புத்தகம் வாங்கினேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0035"
+        },
+        {
+         "w": "வை",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Keep / Put",
+         "example": "நான் மேசையில் வைத்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0036"
+        },
+        {
+         "w": "எடு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Take",
+         "example": "நான் பையை எடுத்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0037"
+        },
+        {
+         "w": "மூடு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Close",
+         "example": "நான் கணினியை மூடினேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0038"
+        },
+        {
+         "w": "இரு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Be / Stay",
+         "example": "நான் அமைதியாக இருந்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0039"
+        },
+        {
+         "w": "தெரிந்துகொள்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Know",
+         "example": "நான் புதிய மாணவனைத் தெரிந்துகொண்டேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0040"
+        },
+        {
+         "w": "புரிந்துகொள்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Understand",
+         "example": "நான் பாடத்தைப் புரிந்துகொண்டேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0041"
+        },
+        {
+         "w": "மற",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Forget",
+         "example": "நான் வீட்டுப்பாடத்தை மறந்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0042"
+        },
+        {
+         "w": "முடி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Finish",
+         "example": "நான் வேலையை முடித்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0043"
+        },
+        {
+         "w": "வாசி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Read",
+         "example": "நான் புத்தகம் வாசித்தேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0044"
+        },
+        {
+         "w": "மன்னிப்பு கேள்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Apologize",
+         "example": "நான் மன்னிப்பு கேட்டேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0045"
+        },
+        {
+         "w": "ஆசைப்படு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Desire / Wish",
+         "example": "நான் பரிசு பெற ஆசைப்பட்டேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0046"
+        },
+        {
+         "w": "காட்டு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Show",
+         "example": "நான் ஓவியத்தைக் காட்டினேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0047"
+        },
+        {
+         "w": "அனுப்பு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Send",
+         "example": "நான் மின்னஞ்சல் அனுப்பினேன்",
+         "group": "School & classroom",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0048"
+        }
+       ]
+      },
+      {
+       "component": "Playground & sports",
+       "status": "listed",
+       "words": [
+        {
+         "w": "நட",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Walk",
+         "example": "நான் மெதுவாக நடந்தேன்",
+         "group": "Playground & sports",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0049"
+        },
+        {
+         "w": "ஓடு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Run",
+         "example": "நான் வேகமாக ஓடினேன்",
+         "group": "Playground & sports",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0050"
+        },
+        {
+         "w": "விளையாடு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Play",
+         "example": "நான் பந்து விளையாடினேன்",
+         "group": "Playground & sports",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0051"
+        },
+        {
+         "w": "பங்குபெறு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Participate",
+         "example": "நான் போட்டியில் பங்குபெற்றேன்",
+         "group": "Playground & sports",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0052"
+        },
+        {
+         "w": "அடி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Beat",
+         "example": "நான் அவனை அடித்தேன்",
+         "group": "Playground & sports",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0053"
+        },
+        {
+         "w": "பிடி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Catch / Hold",
+         "example": "நான் பந்தைப் பிடித்தேன்",
+         "group": "Playground & sports",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0054"
+        },
+        {
+         "w": "விரும்பு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Like",
+         "example": "நான் விளையாட விரும்பினேன்",
+         "group": "Playground & sports",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0055"
+        }
+       ]
+      },
+      {
+       "component": "Emotions & social",
+       "status": "listed",
+       "words": [
+        {
+         "w": "சொல்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Say / Tell",
+         "example": "நான் உண்மையைச் சொன்னேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0056"
+        },
+        {
+         "w": "நினை",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Think",
+         "example": "நான் அங்குச் செல்ல நினைத்தேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0057"
+        },
+        {
+         "w": "சிரி",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Laugh / Smile",
+         "example": "நான் சத்தமாகச்  சிரித்தேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0058"
+        },
+        {
+         "w": "அழு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Cry",
+         "example": "நான் அழுதேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0059"
+        },
+        {
+         "w": "கோபப்படு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Get angry",
+         "example": "நான் அடிக்கடிக் கோபப்பட்டேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0060"
+        },
+        {
+         "w": "வருத்தப்படு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Be sad / Regret",
+         "example": "நான் வீணாக வருத்தப்பட்டேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0061"
+        },
+        {
+         "w": "நம்பு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Believe / Trust",
+         "example": "நான் என் நண்பனை நம்பினேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0062"
+        },
+        {
+         "w": "உதவி செய்",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Help",
+         "example": "நான் உதவி செய்தேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0063"
+        },
+        {
+         "w": "கூப்பிடு",
+         "type": "அடிப்படை வினைச்சொல்",
+         "meaning_en": "Call",
+         "example": "நான் அவனைக் கூப்பிட்டேன்",
+         "group": "Emotions & social",
+         "src": "BVSS TL PLT 2026: 50 high-frequency verbs (Categorized Tamil Verbs and Sentences.docx)",
+         "id": "TL-G1-0064"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "guide": true
+  },
+  {
+   "level": "உயர்நிலை 2 · Sec 2",
+   "n": 2,
+   "units": [
+    {
+     "unit": "தொகுதி 1",
+     "code": "2A U1",
+     "book": "2A",
+     "title": "நட்பு",
+     "title_en": "Friendship",
+     "domain": "உறவுகள்",
+     "domain_en": "Relationships",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "2A U2",
+     "book": "2A",
+     "title": "பொழுதுபோக்கு",
+     "title_en": "Hobbies",
+     "domain": "பொழுதுபோக்கும் கலைகளும்",
+     "domain_en": "Leisure & arts",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "சட்டதிட்டம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0074",
+         "meaning": "கட்டுப்பாடு"
+        },
+        {
+         "w": "பேரும் புகழும்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0013"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "2A U3",
+     "book": "2A",
+     "title": "சுற்றுச்சூழல் பாதுகாப்பு",
+     "title_en": "Protecting the environment",
+     "domain": "இயற்கையும் சுற்றுச்சூழலும்",
+     "domain_en": "Nature & environment",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கொட்டமடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0065",
+         "meaning": "சந்தோஷமாக) அரட்டையடித்தல்"
+        },
+        {
+         "w": "சிட்டாய்ப் பறத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0066",
+         "meaning": "விரைவாகச் செல்லுதல்"
+        },
+        {
+         "w": "செவிசாய்த்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0067",
+         "meaning": "கவனமாகக் கேட்டல்"
+        },
+        {
+         "w": "ஓட்டம் பிடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0006",
+         "meaning": "தப்பித்தல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 4",
+     "code": "2A U4",
+     "book": "2A",
+     "title": "பண்பாட்டு நெறிகளும் விழுமியங்களும்",
+     "title_en": "Cultural norms and values",
+     "domain": "மரபும் பண்பாடும்",
+     "domain_en": "Heritage & culture",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "பயிர் பச்சை",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0075",
+         "meaning": "பசுமையான செடிகொடிகள்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 1",
+     "code": "2B U1",
+     "book": "2B",
+     "title": "நேற்று இன்று நாளை",
+     "title_en": "Yesterday, today, tomorrow",
+     "domain": "அறிவியலும் தொழில்நுட்பமும்",
+     "domain_en": "Science & technology",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "தட்டிக் கழித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0068",
+         "meaning": "பொறுப்பை ஏற்றுக்கொள்ளாமை"
+        },
+        {
+         "w": "தட்டிக் கேட்டல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0069",
+         "meaning": "கண்டித்தல்"
+        },
+        {
+         "w": "தட்டிக் கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0070",
+         "meaning": "பாராட்டுதல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "2B U2",
+     "book": "2B",
+     "title": "நிதியறிவு",
+     "title_en": "Financial literacy",
+     "domain": "வாழ்க்கைத் திறன்கள்",
+     "domain_en": "Life skills",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "பழக்கவழக்கம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0076",
+         "meaning": "தொடர்ந்து பின்பற்றப்படும் பழக்கம்"
+        },
+        {
+         "w": "மேளதாளம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0077",
+         "meaning": "இசை (சந்தோஷம்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "2B U3",
+     "book": "2B",
+     "title": "இளைஞர்களும் சமூகமும்",
+     "title_en": "Youth and society",
+     "domain": "சமூகமும் நாடும்",
+     "domain_en": "Society & nation",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "தட்டிப் பறித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0071",
+         "meaning": "அபகரித்தல்"
+        },
+        {
+         "w": "வாயைக் கட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0072",
+         "meaning": "உணவு முறையில் கட்டுப்பாடு"
+        },
+        {
+         "w": "வாலாட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0073",
+         "meaning": "சேட்டை செய்தல்"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "guide": true
+  },
+  {
+   "level": "உயர்நிலை 3 · Sec 3",
+   "n": 3,
+   "units": [
+    {
+     "unit": "தொகுதி 1",
+     "code": "U1",
+     "book": "3",
+     "title": "கலைகள்",
+     "title_en": "The arts",
+     "domain": "பொழுதுபோக்கும் கலைகளும்",
+     "domain_en": "Leisure & arts",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கைவிரித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0078"
+        },
+        {
+         "w": "கையைக் கடித்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0079",
+         "meaning": "நஷ்டமடைதல்"
+        },
+        {
+         "w": "கைகொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0087",
+         "meaning": "உதவி செய்தல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "U2",
+     "book": "3",
+     "title": "நானும் என் உறவுகளும்",
+     "title_en": "Me and my relationships",
+     "domain": "உறவுகள்",
+     "domain_en": "Relationships",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "குறுக்கும் நெடுக்கும்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0090",
+         "meaning": "தாறுமாறாக / ஒழுங்கில்லாமல்"
+        },
+        {
+         "w": "ஏனோ தானோ",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0093"
+        },
+        {
+         "w": "ஒட்டி உலர்ந்து",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0095",
+         "meaning": "வற்றி / மெலிந்து"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "U3",
+     "book": "3",
+     "title": "தலைமைத்துவப் பண்புகள்",
+     "title_en": "Leadership qualities",
+     "domain": "வாழ்க்கைத் திறன்கள்",
+     "domain_en": "Life skills",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "சொல்லிக் காட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0080"
+        },
+        {
+         "w": "தலையாட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0081"
+        },
+        {
+         "w": "தலையிடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0082",
+         "meaning": "ஒரு காரியத்தில் ஈடுபடுதல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 4",
+     "code": "U4",
+     "book": "3",
+     "title": "இயற்கையோடு இயைந்த வாழ்க்கை",
+     "title_en": "Living in harmony with nature",
+     "domain": "இயற்கையும் சுற்றுச்சூழலும்",
+     "domain_en": "Nature",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "பேரும் புகழும்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0013"
+        },
+        {
+         "w": "ஊண் உறக்கம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0091"
+        },
+        {
+         "w": "ஓய்வு ஒழிச்சல்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0097"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 5",
+     "code": "U5",
+     "book": "3",
+     "title": "தமிழர் வாழ்வியல்",
+     "title_en": "The Tamil way of life",
+     "domain": "மரபும் பண்பாடும்",
+     "domain_en": "Heritage & culture",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கதைகட்டுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0083",
+         "meaning": "இல்லாததைச் சொல்லுதல்"
+        },
+        {
+         "w": "காதுகுத்துதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0085",
+         "meaning": "ஏமாற்றுதல்"
+        },
+        {
+         "w": "அள்ளிக் கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0089"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 6",
+     "code": "U6",
+     "book": "3",
+     "title": "மனநலம் பேணல்",
+     "title_en": "Mental well-being",
+     "domain": "சுகாதாரமும் உடல்நலமும்",
+     "domain_en": "Health",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "வற்றி வறண்டு",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0092"
+        },
+        {
+         "w": "வாடி வதங்கி",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0094"
+        },
+        {
+         "w": "வாட்டசாட்டம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0096",
+         "meaning": "நல்ல உடலமைப்பு"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 7",
+     "code": "U7",
+     "book": "3",
+     "title": "தமிழும் உலகமும்",
+     "title_en": "Tamil and the world",
+     "domain": "உலகமும் நாமும்",
+     "domain_en": "The world and us",
+     "term": 3,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "பம்பரமாகச் சுழலுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0084",
+         "meaning": "விரைவாகச் செய்தல்/ அதிக முயற்சி செய்தல்"
+        },
+        {
+         "w": "மனந்திறத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0086"
+        },
+        {
+         "w": "மெய்ம்மறத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0088"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "guide": true
+  },
+  {
+   "level": "உயர்நிலை 4 · Sec 4",
+   "n": 4,
+   "units": [
+    {
+     "unit": "தொகுதி 1",
+     "code": "U1",
+     "book": "4",
+     "title": "உரிமைகளும் கடமைகளும்",
+     "title_en": "Rights and duties",
+     "domain": "உறவுகள்",
+     "domain_en": "Relationships",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "நோட்டம் பார்த்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0098"
+        },
+        {
+         "w": "பின்வாங்குதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0099",
+         "meaning": "திரும்பப் பெறுதல்"
+        },
+        {
+         "w": "மனக்கோட்டை",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0100"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 2",
+     "code": "U2",
+     "book": "4",
+     "title": "பாரம்பரியமும் பழக்கவழக்கங்களும்",
+     "title_en": "Traditions and customs",
+     "domain": "மரபும் பண்பாடும்",
+     "domain_en": "Heritage & culture",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "கூச்சல் குழப்பம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0107",
+         "meaning": "தேவையற்ற சத்தம்"
+        },
+        {
+         "w": "ஊரும் பேரும்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0108",
+         "meaning": "அறிமுகம் / தெரிந்த"
+        },
+        {
+         "w": "கண்டதையும் கேட்டதையும்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0111"
+        },
+        {
+         "w": "ஆடை அணி",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0113"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 3",
+     "code": "U3",
+     "book": "4",
+     "title": "நாட்டுருவாக்கம்",
+     "title_en": "Nation-building",
+     "domain": "சமூகமும் நாடும்",
+     "domain_en": "Society & nation",
+     "term": 1,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook; the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "அள்ளியிறைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0101",
+         "meaning": "அதிகம் (வீண்) செலவு செய்தல்"
+        },
+        {
+         "w": "இடங்கொடுத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0102",
+         "meaning": "வழி விடுதல்/ செல்லம் கொடுத்தல்"
+        },
+        {
+         "w": "இடித்துரைத்தல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0103",
+         "meaning": "கண்டித்து அறிவுரை கூறுதல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 4",
+     "code": "U4",
+     "book": "4",
+     "title": "தொழில்முனைப்பு",
+     "title_en": "Entrepreneurship",
+     "domain": "வாழ்க்கைத் திறன்கள்",
+     "domain_en": "Life skills",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "மேடு பள்ளம்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0112"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 5",
+     "code": "U5",
+     "book": "4",
+     "title": "ஆக்கமும் வளர்ச்சியும்",
+     "title_en": "Creation and progress",
+     "domain": "அறிவியலும் தொழில்நுட்பமும்",
+     "domain_en": "Science & technology",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "மரபுத்தொடர்கள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "இரண்டுபடுதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0104",
+         "meaning": "பிளவு படுதல் / அதிக சத்தமிடுதல்"
+        },
+        {
+         "w": "எடுத்தெறிதல்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0105"
+        },
+        {
+         "w": "கண்மூடித்தனம்",
+         "type": "மரபுத்தொடர்",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0106",
+         "meaning": "குருட்டுத்தனம்/ சிந்திக்காமல் செயல்படுதல்"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "unit": "தொகுதி 6",
+     "code": "U6",
+     "book": "4",
+     "title": "புத்தம் புது பூமி",
+     "title_en": "A brand-new Earth",
+     "domain": "உலகமும் நாமும்",
+     "domain_en": "The world and us",
+     "term": 2,
+     "components": [
+      {
+       "component": "பாடநூல் சொற்கள் · Textbook words",
+       "status": "unknown",
+       "note": "இன்னும் பட்டியலிடப்படவில்லை · Not yet listed. The unit's new words are printed in the student textbook (சொற்பொருள் அறிவோம் section); the teacher guide does not reproduce them.",
+       "words": []
+      },
+      {
+       "component": "இணைமொழிகள்",
+       "status": "listed",
+       "words": [
+        {
+         "w": "எதிரும் புதிரும்",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0109",
+         "meaning": "எதிர்மறை / நேர்மாறாக"
+        },
+        {
+         "w": "ஏட்டிக்குப் போட்டி",
+         "type": "இணைமொழி",
+         "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
+         "id": "TL-G1-0110",
+         "meaning": "எதிர்மறை / எதிர்த்துப் பேசுதல்"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "guide": true
+  }
+ ]
+}
