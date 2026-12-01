@@ -137,3 +137,12 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
   .unit{break-inside:avoid;border-color:#999}
   details.unit:not([open]) > .ubody{display:block}
 }
+/* original-English table (all three catalogues) */
+.vt td.o{font:500 15px var(--f-ta);white-space:nowrap}
+.vt td.py{color:var(--muted);font-size:13px}
+.vt{table-layout:auto}.vt td.e{width:55%}
+.vt td.e .none{color:var(--muted);font-style:italic;font-size:12.5px}
+.vt td.wh{color:var(--muted);font-size:12.5px;white-space:nowrap}
+.vt tbody tr.grp th{background:var(--soft);font-size:12.5px;border-left:4px solid var(--c)}
+@media (max-width:640px){.vt td.o,.vt td.py,.vt td.wh{white-space:normal}}
+.vt td.o{white-space:normal;width:40%}.vt td.py{white-space:nowrap;font-size:12.5px}

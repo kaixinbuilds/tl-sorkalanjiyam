@@ -22,6 +22,10 @@ Meanings come from the department's idiom lists. Items with no meaning say so. U
 - Items whose unit could not be identified are filed under their year as *அலகு அடையாளம் காணப்படவில்லை · Unit not identified*.
 - Every unit has a *பாடநூல் சொற்கள் · Textbook words: not yet listed* marker until someone types in the textbook word boxes.
 
+## English drafts (1 Dec 2026)
+
+The Tamil–English view gives English for every item. Where the department lists had no English, it is a machine-translated draft (`en_draft: 1`, shown as *draft*) for the TL team to check. Drafts live in `tools/en_draft.json`; after rebuilding, run `python3 tools/apply_en.py`.
+
 ## Rebuilding the data
 
 ```bash

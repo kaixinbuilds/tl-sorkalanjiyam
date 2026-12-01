@@ -200,15 +200,31 @@
     }).join("") + "</ul>" : '<p class="empty">Nothing matches.</p>';
   }
 
+  /* ---------- Tamil-English table (1 Dec 2026). Drafts (en_draft) are machine translations, to be checked by the TL team. ---------- */
+  function viewTable() {
+    var its = items.filter(matches), last = "";
+    var body = its.map(function (it) {
+      var U = it.unit;
+      var g = it.course + " · Sec " + it.level + " · " + (U.unit === LOOSE ? "unit not identified" : U.unit === "PLT" ? "PLT core verbs" : (U.code || U.unit) + " " + (U.title || "") + (U.term ? " · Term " + U.term : ""));
+      var head = "";
+      if (g !== last) { last = g; head = '<tr class="grp" style="--c:' + it.color + '"><th colspan="3" lang="ta">' + esc(g) + "</th></tr>"; }
+      var en = it.w.meaning_en ? hl(it.w.meaning_en) + (it.w.en_draft ? ' <span class="small muted" title="Machine-translated draft, to be checked">draft</span>' : "") : '<span class="none">not yet</span>';
+      return head + '<tr><td class="o" lang="ta">' + hl(it.w.w) + '</td><td class="py">' + esc(it.w.type) + '</td><td class="e">' + en + "</td></tr>";
+    }).join("");
+    $("#view-table").innerHTML = its.length
+      ? '<p class="small muted">English from the department idiom lists where they have it. Items marked <i>draft</i> were machine-translated on 1 Dec 2026 and need checking by the TL team.</p><div class="tablewrap"><table class="vt"><thead><tr><th>தமிழ் Tamil</th><th>Type</th><th>English</th></tr></thead><tbody>' + body + "</tbody></table></div>"
+      : '<p class="empty">Nothing matches.</p>';
+  }
+
   /* ---------- csv ---------- */
   function csv() {
-    var cols = ["id", "course", "level", "term_2027", "unit", "unit_title", "unit_title_en", "placed_in_unit", "type", "item", "meaning", "meaning_en", "example", "source", "meaning_source", "note"];
+    var cols = ["id", "course", "level", "term_2027", "unit", "unit_title", "unit_title_en", "placed_in_unit", "type", "item", "meaning", "meaning_en", "example", "source", "meaning_source", "note", "english_is_draft"];
     var lines = [cols.join(",")];
     var q = function (v) { v = v == null ? "" : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
     items.filter(matches).forEach(function (it) {
       var U = it.unit, w = it.w;
       lines.push([w.id, it.course, it.level, U.term || "", U.unit === LOOSE ? "" : (U.code || U.unit), U.unit === LOOSE ? "" : U.title, U.title_en || "",
-        it.placed ? "yes" : "no", w.type, w.w, w.meaning, w.meaning_en, w.example, w.src, w.meaning_src, w.note].map(q).join(","));
+        it.placed ? "yes" : "no", w.type, w.w, w.meaning, w.meaning_en, w.example, w.src, w.meaning_src, w.note, w.en_draft ? "yes" : ""].map(q).join(","));
     });
     var blob = new Blob(["﻿" + lines.join("\n")], { type: "text/csv;charset=utf-8" });
     var a = document.createElement("a");
@@ -220,7 +236,7 @@
   /* ---------- render ---------- */
   function render() {
     var v = state.view;
-    ["when", "unit", "index", "stocktake"].forEach(function (k) { $("#view-" + k).hidden = k !== v; });
+    ["when", "unit", "index", "table", "stocktake"].forEach(function (k) { $("#view-" + k).hidden = k !== v; });
     document.querySelectorAll(".tabs a").forEach(function (a) { a.setAttribute("aria-current", a.dataset.view === v ? "page" : "false"); });
     $("#controls").hidden = v === "stocktake";
     if (v === "stocktake") return;
@@ -228,12 +244,13 @@
     $("#count").textContent = n + " item" + (n === 1 ? "" : "s") + (filtering() || state.course !== "all" || state.level !== "all" ? " match" : " in the catalogue");
     if (v === "unit") viewUnit();
     else if (v === "when") viewWhen();
+    else if (v === "table") viewTable();
     else viewIndex();
   }
 
   function route() {
     var h = (location.hash || "#when").slice(1);
-    state.view = ["when", "unit", "index", "stocktake"].indexOf(h) >= 0 ? h : "when";
+    state.view = ["when", "unit", "index", "table", "stocktake"].indexOf(h) >= 0 ? h : "when";
     render();
   }
 

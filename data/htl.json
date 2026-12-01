@@ -59,25 +59,33 @@
          "w": "தை பிறந்தால் வழி பிறக்கும்",
          "type": "பழமொழி",
          "src": "CPDD teacher guide (quoted in a lesson)",
-         "id": "TL-HTL-0042"
+         "id": "TL-HTL-0042",
+         "meaning_en": "a new season brings new hope and solutions",
+         "en_draft": 1
         },
         {
          "w": "அகல உழுவதைவிட ஆழ உழு",
          "type": "பழமொழி",
          "src": "CPDD teacher guide (quoted in a lesson)",
-         "id": "TL-HTL-0043"
+         "id": "TL-HTL-0043",
+         "meaning_en": "do things thoroughly rather than superficially",
+         "en_draft": 1
         },
         {
          "w": "கரும்பு தின்னக் கூலியா?",
          "type": "பழமொழி",
          "src": "CPDD teacher guide (quoted in a lesson)",
-         "id": "TL-HTL-0044"
+         "id": "TL-HTL-0044",
+         "meaning_en": "no reward needed for doing what one enjoys",
+         "en_draft": 1
         },
         {
          "w": "ஆடிப் பட்டம் தேடி விதை",
          "type": "பழமொழி",
          "src": "CPDD teacher guide (quoted in a lesson)",
-         "id": "TL-HTL-0045"
+         "id": "TL-HTL-0045",
+         "meaning_en": "do things at the right time",
+         "en_draft": 1
         }
        ]
       }
@@ -209,13 +217,17 @@
          "w": "நோயற்ற வாழ்வே குறைவற்ற செல்வம்",
          "type": "பழமொழி",
          "src": "CPDD teacher guide (quoted in a lesson)",
-         "id": "TL-HTL-0046"
+         "id": "TL-HTL-0046",
+         "meaning_en": "good health is the greatest wealth",
+         "en_draft": 1
         },
         {
          "w": "நொறுங்கத் தின்றால் நூறு வயது",
          "type": "பழமொழி",
          "src": "CPDD teacher guide (quoted in a lesson)",
-         "id": "TL-HTL-0047"
+         "id": "TL-HTL-0047",
+         "meaning_en": "chew your food well and you will live long",
+         "en_draft": 1
         }
        ]
       }
@@ -245,7 +257,9 @@
          "w": "இல்லாததும் பொல்லாததும்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 14",
-         "id": "TL-HTL-0038"
+         "id": "TL-HTL-0038",
+         "meaning_en": "false and malicious talk",
+         "en_draft": 1
         }
        ]
       }
@@ -277,13 +291,17 @@
          "src": "TL syllabus 2021, appendix 4 no. 20",
          "meaning": "சேட்டை செய்தல்",
          "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
-         "id": "TL-HTL-0014"
+         "id": "TL-HTL-0014",
+         "meaning_en": "to make mischief",
+         "en_draft": 1
         },
         {
          "w": "ஆழம் பார்த்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 21",
-         "id": "TL-HTL-0016"
+         "id": "TL-HTL-0016",
+         "meaning_en": "to test the waters; to sound someone out",
+         "en_draft": 1
         },
         {
          "w": "இட்டுக்கட்டுதல்",
@@ -307,7 +325,9 @@
          "w": "ஒத்தூதுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 24",
-         "id": "TL-HTL-0022"
+         "id": "TL-HTL-0022",
+         "meaning_en": "to echo others blindly; to be a yes-man",
+         "en_draft": 1
         },
         {
          "w": "ஒருகை பார்த்தல்",
@@ -339,13 +359,17 @@
          "src": "TL syllabus 2021, appendix 5 no. 10",
          "meaning": "பசுமையான செடிகொடிகள்",
          "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
-         "id": "TL-HTL-0030"
+         "id": "TL-HTL-0030",
+         "meaning_en": "green crops and plants",
+         "en_draft": 1
         },
         {
          "w": "அழுத்தம் திருத்தம்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 13",
-         "id": "TL-HTL-0036"
+         "id": "TL-HTL-0036",
+         "meaning_en": "clearly and firmly",
+         "en_draft": 1
         },
         {
          "w": "இன்பதுன்பம்",
@@ -435,7 +459,9 @@
          "meaning": "உணவு முறையில் கட்டுப்பாடு",
          "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
          "id": "TL-HTL-0012",
-         "note": "Named in more than one unit: 1B U1, 1B U3"
+         "note": "Named in more than one unit: 1B U1, 1B U3",
+         "meaning_en": "to control one's diet",
+         "en_draft": 1
         },
         {
          "w": "ஓட்டைக்கை",
@@ -519,7 +545,9 @@
          "src": "TL syllabus 2021, appendix 5 no. 1",
          "meaning": "மரியாதையாக நடந்துகொள்ளுதல்",
          "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
-         "id": "TL-HTL-0027"
+         "id": "TL-HTL-0027",
+         "meaning_en": "humble and well-mannered behaviour",
+         "en_draft": 1
         },
         {
          "w": "தானதர்மம்",
@@ -545,7 +573,9 @@
          "src": "TL syllabus 2021, appendix 5 no. 3",
          "meaning": "நிலையாக, சிலைபோல நிற்றல்",
          "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
-         "id": "TL-HTL-0031"
+         "id": "TL-HTL-0031",
+         "meaning_en": "perfectly still, like a statue",
+         "en_draft": 1
         },
         {
          "w": "பழக்கவழக்கம்",
@@ -554,7 +584,9 @@
          "meaning": "தொடர்ந்து பின்பற்றப்படும் பழக்கம்",
          "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
          "id": "TL-HTL-0032",
-         "note": "Named in more than one unit: 1B U2, 1B U3"
+         "note": "Named in more than one unit: 1B U2, 1B U3",
+         "meaning_en": "customs and habits",
+         "en_draft": 1
         },
         {
          "w": "ஆற அமர",
@@ -563,7 +595,9 @@
          "meaning": "நிதானமாக",
          "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
          "id": "TL-HTL-0033",
-         "note": "Named in more than one unit: 1B U1, 1B U3"
+         "note": "Named in more than one unit: 1B U1, 1B U3",
+         "meaning_en": "calmly and unhurriedly",
+         "en_draft": 1
         },
         {
          "w": "மேளதாளம்",
@@ -590,7 +624,9 @@
          "src": "TL syllabus 2021, appendix 5 no. 7",
          "meaning": "வீட்டில் உள்ள தேவையற்ற பழுதான பொருள்கள்",
          "meaning_src": "Idioms and Phrases Sec 1 Express List.docx",
-         "id": "TL-HTL-0039"
+         "id": "TL-HTL-0039",
+         "meaning_en": "broken, useless household junk",
+         "en_draft": 1
         },
         {
          "w": "சட்டதிட்டம்",
@@ -738,7 +774,9 @@
          "w": "ஓய்வு ஒழிச்சல்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 19",
-         "id": "TL-HTL-0081"
+         "id": "TL-HTL-0081",
+         "meaning_en": "rest and respite",
+         "en_draft": 1
         },
         {
          "w": "கூச்சல் குழப்பம்",
@@ -753,7 +791,9 @@
          "w": "பேரும் புகழும்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 22",
-         "id": "TL-HTL-0087"
+         "id": "TL-HTL-0087",
+         "meaning_en": "name and fame; renown",
+         "en_draft": 1
         }
        ]
       }
@@ -783,7 +823,9 @@
          "w": "மனக்கோட்டை",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 40",
-         "id": "TL-HTL-0074"
+         "id": "TL-HTL-0074",
+         "meaning_en": "castles in the air; daydreams",
+         "en_draft": 1
         }
        ]
       }
@@ -862,7 +904,9 @@
          "w": "மனந்திறத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 41",
-         "id": "TL-HTL-0049"
+         "id": "TL-HTL-0049",
+         "meaning_en": "to open one's heart; to speak frankly",
+         "en_draft": 1
         },
         {
          "w": "காதுகுத்துதல்",
@@ -877,19 +921,25 @@
          "w": "மெய்ம்மறத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 42",
-         "id": "TL-HTL-0051"
+         "id": "TL-HTL-0051",
+         "meaning_en": "to be lost in rapture; to be entranced",
+         "en_draft": 1
         },
         {
          "w": "காலில் விழுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 29",
-         "id": "TL-HTL-0052"
+         "id": "TL-HTL-0052",
+         "meaning_en": "to plead humbly; to beg",
+         "en_draft": 1
         },
         {
          "w": "அள்ளிக் கொடுத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 43",
-         "id": "TL-HTL-0053"
+         "id": "TL-HTL-0053",
+         "meaning_en": "to give generously",
+         "en_draft": 1
         },
         {
          "w": "அள்ளியிறைத்தல்",
@@ -913,7 +963,9 @@
          "w": "கைவிரித்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 32",
-         "id": "TL-HTL-0058"
+         "id": "TL-HTL-0058",
+         "meaning_en": "to refuse help; to say one cannot help",
+         "en_draft": 1
         },
         {
          "w": "இடித்துரைத்தல்",
@@ -937,25 +989,33 @@
          "w": "சொல்லிக் காட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 34",
-         "id": "TL-HTL-0062"
+         "id": "TL-HTL-0062",
+         "meaning_en": "to keep reminding someone of a favour done",
+         "en_draft": 1
         },
         {
          "w": "இழுக்கடித்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 48",
-         "id": "TL-HTL-0063"
+         "id": "TL-HTL-0063",
+         "meaning_en": "to delay; to make someone run around",
+         "en_draft": 1
         },
         {
          "w": "தலையாட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 35",
-         "id": "TL-HTL-0064"
+         "id": "TL-HTL-0064",
+         "meaning_en": "to agree blindly; to nod along",
+         "en_draft": 1
         },
         {
          "w": "எடுத்தெறிதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 49",
-         "id": "TL-HTL-0065"
+         "id": "TL-HTL-0065",
+         "meaning_en": "to speak rudely or dismissively",
+         "en_draft": 1
         },
         {
          "w": "தலையிடுதல்",
@@ -979,13 +1039,17 @@
          "w": "நோட்டம் பார்த்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 37",
-         "id": "TL-HTL-0068"
+         "id": "TL-HTL-0068",
+         "meaning_en": "to observe secretly; to scout out",
+         "en_draft": 1
         },
         {
          "w": "கண்ணை மறைத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 51",
-         "id": "TL-HTL-0069"
+         "id": "TL-HTL-0069",
+         "meaning_en": "to cloud one's judgement",
+         "en_draft": 1
         },
         {
          "w": "பம்பரமாகச் சுழலுதல்",
@@ -1000,7 +1064,9 @@
          "w": "கண் பிதுங்குதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 52",
-         "id": "TL-HTL-0071"
+         "id": "TL-HTL-0071",
+         "meaning_en": "to be hard-pressed; to struggle badly",
+         "en_draft": 1
         },
         {
          "w": "பின்வாங்குதல்",
@@ -1030,21 +1096,27 @@
          "w": "ஊண் உறக்கம்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 16",
-         "id": "TL-HTL-0075"
+         "id": "TL-HTL-0075",
+         "meaning_en": "food and sleep; basic needs",
+         "en_draft": 1
         },
         {
          "w": "வாடி வதங்கி",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 24",
          "id": "TL-HTL-0076",
-         "note": "Named in more than one unit: 2A U4, 2B U2"
+         "note": "Named in more than one unit: 2A U4, 2B U2",
+         "meaning_en": "withered and worn out",
+         "en_draft": 1
         },
         {
          "w": "ஏனோ தானோ",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 17",
          "id": "TL-HTL-0077",
-         "note": "Named in more than one unit: 2A U2, 2A U4"
+         "note": "Named in more than one unit: 2A U2, 2A U4",
+         "meaning_en": "carelessly; half-heartedly",
+         "en_draft": 1
         },
         {
          "w": "வாட்டசாட்டம்",
@@ -1059,7 +1131,9 @@
          "w": "இளைத்து களைத்து",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 26",
-         "id": "TL-HTL-0080"
+         "id": "TL-HTL-0080",
+         "meaning_en": "thin and exhausted",
+         "en_draft": 1
         },
         {
          "w": "குறுக்கும் நெடுக்கும்",
@@ -1092,19 +1166,25 @@
          "w": "கண்டதையும் கேட்டதையும்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 30",
-         "id": "TL-HTL-0088"
+         "id": "TL-HTL-0088",
+         "meaning_en": "anything and everything, indiscriminately",
+         "en_draft": 1
         },
         {
          "w": "வற்றி வறண்டு",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 23",
-         "id": "TL-HTL-0089"
+         "id": "TL-HTL-0089",
+         "meaning_en": "dried up and parched",
+         "en_draft": 1
         },
         {
          "w": "மேடு பள்ளம்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 31",
-         "id": "TL-HTL-0090"
+         "id": "TL-HTL-0090",
+         "meaning_en": "ups and downs",
+         "en_draft": 1
         }
        ]
       }
@@ -1141,7 +1221,9 @@
          "w": "கிள்ளுக்கீரை",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 55",
-         "id": "TL-HTL-0093"
+         "id": "TL-HTL-0093",
+         "meaning_en": "someone treated as insignificant",
+         "en_draft": 1
         }
        ]
       }
@@ -1249,13 +1331,17 @@
          "w": "ஏற்ற தாழ்வு",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 42",
-         "id": "TL-HTL-0121"
+         "id": "TL-HTL-0121",
+         "meaning_en": "inequality; ups and downs",
+         "en_draft": 1
         },
         {
          "w": "நடை உடை",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 37",
-         "id": "TL-HTL-0128"
+         "id": "TL-HTL-0128",
+         "meaning_en": "bearing and dress",
+         "en_draft": 1
         },
         {
          "w": "போரும் பூசலும்",
@@ -1341,7 +1427,9 @@
          "src": "TL syllabus 2021, appendix 5 no. 44",
          "meaning": "எல்லையில்லை",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0125"
+         "id": "TL-HTL-0125",
+         "meaning_en": "boundless; without limit",
+         "en_draft": 1
         },
         {
          "w": "பட்டம் பதவி",
@@ -1349,7 +1437,9 @@
          "src": "TL syllabus 2021, appendix 5 no. 46",
          "meaning": "படிப்பும் நல்ல வேலையும்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0129"
+         "id": "TL-HTL-0129",
+         "meaning_en": "education and a good position",
+         "en_draft": 1
         },
         {
          "w": "விருப்பு வெறுப்பு",
@@ -1433,7 +1523,9 @@
          "src": "TL syllabus 2021, appendix 4 no. 70",
          "meaning": "மிகுந்த ஈடுபாட்டுடன் ஒரு செயலைச் செய்தல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0096"
+         "id": "TL-HTL-0096",
+         "meaning_en": "to give one's all",
+         "en_draft": 1
         },
         {
          "w": "கைநனைத்தல்",
@@ -1450,13 +1542,17 @@
          "src": "TL syllabus 2021, appendix 4 no. 71",
          "meaning": "கேடு விளைவித்தல், ஆபத்து உண்டாக்குதல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0098"
+         "id": "TL-HTL-0098",
+         "meaning_en": "to cause ruin; to endanger",
+         "en_draft": 1
         },
         {
          "w": "தலைமுழுகுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 58",
-         "id": "TL-HTL-0099"
+         "id": "TL-HTL-0099",
+         "meaning_en": "to cut off all ties",
+         "en_draft": 1
         },
         {
          "w": "குழிபறித்தல்",
@@ -1464,7 +1560,9 @@
          "src": "TL syllabus 2021, appendix 4 no. 72",
          "meaning": "கேடு விளைவித்தல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0100"
+         "id": "TL-HTL-0100",
+         "meaning_en": "to scheme against; to undermine",
+         "en_draft": 1
         },
         {
          "w": "தலைமேற்கொள்ளுதல்",
@@ -1481,7 +1579,9 @@
          "src": "TL syllabus 2021, appendix 4 no. 73",
          "meaning": "அடுத்தவரைத் தாழ்த்துதல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0102"
+         "id": "TL-HTL-0102",
+         "meaning_en": "to belittle; to put down",
+         "en_draft": 1
         },
         {
          "w": "தலையெடுத்தல்",
@@ -1498,13 +1598,17 @@
          "src": "TL syllabus 2021, appendix 4 no. 74",
          "meaning": "மறைந்து வாழும் நிலை",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0104"
+         "id": "TL-HTL-0104",
+         "meaning_en": "in hiding",
+         "en_draft": 1
         },
         {
          "w": "நட்டாற்றில் விடுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 61",
-         "id": "TL-HTL-0105"
+         "id": "TL-HTL-0105",
+         "meaning_en": "to abandon someone midway in trouble",
+         "en_draft": 1
         },
         {
          "w": "திக்குமுக்காடுதல்",
@@ -1519,7 +1623,9 @@
          "w": "முகங்கொடுத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 62",
-         "id": "TL-HTL-0107"
+         "id": "TL-HTL-0107",
+         "meaning_en": "to face; to respond to",
+         "en_draft": 1
         },
         {
          "w": "நெஞ்சைப் பிளத்தல்",
@@ -1527,7 +1633,9 @@
          "src": "TL syllabus 2021, appendix 4 no. 76",
          "meaning": "கடுமையான துயரத்தால் மனம் வருந்துதல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0108"
+         "id": "TL-HTL-0108",
+         "meaning_en": "to be heartbroken with grief",
+         "en_draft": 1
         },
         {
          "w": "நொடித்துப் போதல்",
@@ -1562,13 +1670,17 @@
          "src": "TL syllabus 2021, appendix 4 no. 78",
          "meaning": "ஒன்றை மறைக்க முயலுதல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0112"
+         "id": "TL-HTL-0112",
+         "meaning_en": "to cover up; to gloss over",
+         "en_draft": 1
         },
         {
          "w": "வலைவீசுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 65",
-         "id": "TL-HTL-0113"
+         "id": "TL-HTL-0113",
+         "meaning_en": "to search far and wide; to lure",
+         "en_draft": 1
         },
         {
          "w": "பேச்சுக் கொடுத்தல்",
@@ -1594,7 +1706,9 @@
          "src": "TL syllabus 2021, appendix 4 no. 80",
          "meaning": "நம்பிகைத் துரோகம் செய்த",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0116"
+         "id": "TL-HTL-0116",
+         "meaning_en": "to betray; to stab in the back",
+         "en_draft": 1
         },
         {
          "w": "இடுப்பொடிதல்",
@@ -1602,7 +1716,9 @@
          "src": "TL syllabus 2021, appendix 4 no. 67",
          "meaning": "உடல் வருந்தும் அளவிற்கு வேலைசெய்தல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0117"
+         "id": "TL-HTL-0117",
+         "meaning_en": "to work back-breakingly hard",
+         "en_draft": 1
         }
        ]
       },
@@ -1614,7 +1730,9 @@
          "w": "கையுங்களவும்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 33",
-         "id": "TL-HTL-0120"
+         "id": "TL-HTL-0120",
+         "meaning_en": "red-handed",
+         "en_draft": 1
         },
         {
          "w": "சீரும் சிறப்பும்",
@@ -1631,7 +1749,9 @@
          "src": "TL syllabus 2021, appendix 5 no. 45",
          "meaning": "நுணுக்கங்களை அறிந்து செயல்படுதல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0127"
+         "id": "TL-HTL-0127",
+         "meaning_en": "the ins and outs; know-how",
+         "en_draft": 1
         },
         {
          "w": "முட்டி மோதி",
@@ -1639,7 +1759,9 @@
          "src": "TL syllabus 2021, appendix 5 no. 47",
          "meaning": "இடித்துத் தள்ளுதல்",
          "meaning_src": "Idioms and Phrases 4 Express List.docx",
-         "id": "TL-HTL-0131"
+         "id": "TL-HTL-0131",
+         "meaning_en": "jostling and pushing",
+         "en_draft": 1
         }
        ]
       }
@@ -1694,37 +1816,49 @@
          "w": "அரிய பெரிய",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 49",
-         "id": "TL-HTL-0167"
+         "id": "TL-HTL-0167",
+         "meaning_en": "rare and great",
+         "en_draft": 1
         },
         {
          "w": "ஆடை அணி",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 50",
-         "id": "TL-HTL-0169"
+         "id": "TL-HTL-0169",
+         "meaning_en": "clothes and ornaments",
+         "en_draft": 1
         },
         {
          "w": "எலும்பும் தோலும்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 51",
-         "id": "TL-HTL-0171"
+         "id": "TL-HTL-0171",
+         "meaning_en": "skin and bones; very thin",
+         "en_draft": 1
         },
         {
          "w": "ஏச்சுப் பேச்சு",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 52",
-         "id": "TL-HTL-0173"
+         "id": "TL-HTL-0173",
+         "meaning_en": "scolding and insults",
+         "en_draft": 1
         },
         {
          "w": "ஏற இறங்க",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 53",
-         "id": "TL-HTL-0175"
+         "id": "TL-HTL-0175",
+         "meaning_en": "up and down (looking someone over critically)",
+         "en_draft": 1
         },
         {
          "w": "கணக்கு வழக்கு",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 54",
-         "id": "TL-HTL-0177"
+         "id": "TL-HTL-0177",
+         "meaning_en": "accounts and dealings",
+         "en_draft": 1
         },
         {
          "w": "கண்ணீரும் கம்பலையும்",
@@ -1739,7 +1873,9 @@
          "w": "காரசாரம்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 56",
-         "id": "TL-HTL-0181"
+         "id": "TL-HTL-0181",
+         "meaning_en": "heated; fiery (e.g. a debate)",
+         "en_draft": 1
         }
        ]
       }
@@ -1769,13 +1905,17 @@
          "w": "கைப்பாவை",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 89",
-         "id": "TL-HTL-0151"
+         "id": "TL-HTL-0151",
+         "meaning_en": "a puppet; someone controlled by another",
+         "en_draft": 1
         },
         {
          "w": "கிணற்றுத்தவளை",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 96",
-         "id": "TL-HTL-0165"
+         "id": "TL-HTL-0165",
+         "meaning_en": "a narrow-minded person with limited outlook",
+         "en_draft": 1
         }
        ]
       }
@@ -1814,13 +1954,17 @@
          "w": "பொய்யும் புரட்டும்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 58",
-         "id": "TL-HTL-0170"
+         "id": "TL-HTL-0170",
+         "meaning_en": "lies and deceit",
+         "en_draft": 1
         },
         {
          "w": "சூது வாது",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 59",
-         "id": "TL-HTL-0172"
+         "id": "TL-HTL-0172",
+         "meaning_en": "trickery and cunning",
+         "en_draft": 1
         },
         {
          "w": "தப்பும் தவறும்",
@@ -1844,13 +1988,17 @@
          "w": "நரை திரை",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 62",
-         "id": "TL-HTL-0178"
+         "id": "TL-HTL-0178",
+         "meaning_en": "grey hair and wrinkles; old age",
+         "en_draft": 1
         },
         {
          "w": "மண்ணும் விண்ணும்",
          "type": "இணைமொழி",
          "src": "TL syllabus 2021, appendix 5 no. 63",
-         "id": "TL-HTL-0180"
+         "id": "TL-HTL-0180",
+         "meaning_en": "earth and sky; everywhere",
+         "en_draft": 1
         }
        ]
       }
@@ -1880,13 +2028,17 @@
          "w": "கூழைக்கும்பிடு",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 97",
-         "id": "TL-HTL-0136"
+         "id": "TL-HTL-0136",
+         "meaning_en": "servile flattery",
+         "en_draft": 1
         },
         {
          "w": "பகற்கொள்ளை",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 102",
-         "id": "TL-HTL-0146"
+         "id": "TL-HTL-0146",
+         "meaning_en": "daylight robbery; blatant overcharging",
+         "en_draft": 1
         }
        ]
       }
@@ -1916,25 +2068,33 @@
          "w": "நீலிக்கண்ணீர்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 108",
-         "id": "TL-HTL-0158"
+         "id": "TL-HTL-0158",
+         "meaning_en": "crocodile tears",
+         "en_draft": 1
         },
         {
          "w": "வயிற்றெரிச்சல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 109",
-         "id": "TL-HTL-0160"
+         "id": "TL-HTL-0160",
+         "meaning_en": "jealousy; envy",
+         "en_draft": 1
         },
         {
          "w": "வாய்ப்பந்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 111",
-         "id": "TL-HTL-0164"
+         "id": "TL-HTL-0164",
+         "meaning_en": "empty talk; tall promises",
+         "en_draft": 1
         },
         {
          "w": "வெளுத்து வாங்குதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 112",
-         "id": "TL-HTL-0166"
+         "id": "TL-HTL-0166",
+         "meaning_en": "to scold or beat thoroughly",
+         "en_draft": 1
         }
        ]
       }
@@ -1953,31 +2113,41 @@
          "w": "அசை போடுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 81",
-         "id": "TL-HTL-0135"
+         "id": "TL-HTL-0135",
+         "meaning_en": "to mull over; to ruminate",
+         "en_draft": 1
         },
         {
          "w": "அடிபணிதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 82",
-         "id": "TL-HTL-0137"
+         "id": "TL-HTL-0137",
+         "meaning_en": "to submit; to surrender",
+         "en_draft": 1
         },
         {
          "w": "கொடிகட்டி வாழ்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 98",
-         "id": "TL-HTL-0138"
+         "id": "TL-HTL-0138",
+         "meaning_en": "to live in prosperity and fame",
+         "en_draft": 1
         },
         {
          "w": "அள்ளிக் குவித்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 83",
-         "id": "TL-HTL-0139"
+         "id": "TL-HTL-0139",
+         "meaning_en": "to amass in large amounts",
+         "en_draft": 1
         },
         {
          "w": "சரிக்கட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 99",
-         "id": "TL-HTL-0140"
+         "id": "TL-HTL-0140",
+         "meaning_en": "to win over; to make up for",
+         "en_draft": 1
         },
         {
          "w": "ஆணித்தரம்",
@@ -2001,7 +2171,9 @@
          "w": "ஆலாப் பறத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 85",
-         "id": "TL-HTL-0143"
+         "id": "TL-HTL-0143",
+         "meaning_en": "to be desperate; to run about anxiously",
+         "en_draft": 1
         },
         {
          "w": "சூறையாடுதல்",
@@ -2016,19 +2188,25 @@
          "w": "வாகைசூடுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 86",
-         "id": "TL-HTL-0145"
+         "id": "TL-HTL-0145",
+         "meaning_en": "to triumph; to win",
+         "en_draft": 1
         },
         {
          "w": "தலைக்கேறுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 87",
-         "id": "TL-HTL-0147"
+         "id": "TL-HTL-0147",
+         "meaning_en": "to go to one's head (pride or anger)",
+         "en_draft": 1
         },
         {
          "w": "பஞ்சாய்ப் பறத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 103",
-         "id": "TL-HTL-0148"
+         "id": "TL-HTL-0148",
+         "meaning_en": "to vanish quickly",
+         "en_draft": 1
         },
         {
          "w": "கரைகண்டவர்",
@@ -2043,20 +2221,26 @@
          "w": "பட்டுத்தேறுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 104",
-         "id": "TL-HTL-0150"
+         "id": "TL-HTL-0150",
+         "meaning_en": "to learn through hard experience",
+         "en_draft": 1
         },
         {
          "w": "பல்லைக் காட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 105",
-         "id": "TL-HTL-0152"
+         "id": "TL-HTL-0152",
+         "meaning_en": "to fawn; to beg meekly",
+         "en_draft": 1
         },
         {
          "w": "எதிர்நீச்சல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 90",
          "id": "TL-HTL-0153",
-         "note": "Named in more than one unit: 4 U3, 4 U4"
+         "note": "Named in more than one unit: 4 U3, 4 U4",
+         "meaning_en": "swimming against the tide; struggling against odds",
+         "en_draft": 1
         },
         {
          "w": "பெயர் பொறித்தல்",
@@ -2071,25 +2255,33 @@
          "w": "பல்லைப் பிடுங்குதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 91",
-         "id": "TL-HTL-0155"
+         "id": "TL-HTL-0155",
+         "meaning_en": "to render someone powerless",
+         "en_draft": 1
         },
         {
          "w": "மலையேறிவிடுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 107",
-         "id": "TL-HTL-0156"
+         "id": "TL-HTL-0156",
+         "meaning_en": "to be gone; to be a thing of the past",
+         "en_draft": 1
         },
         {
          "w": "கங்கணங்கட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 92",
-         "id": "TL-HTL-0157"
+         "id": "TL-HTL-0157",
+         "meaning_en": "to be firmly determined",
+         "en_draft": 1
         },
         {
          "w": "கரிபூசுதல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 93",
-         "id": "TL-HTL-0159"
+         "id": "TL-HTL-0159",
+         "meaning_en": "to bring disgrace",
+         "en_draft": 1
         },
         {
          "w": "கரையேறுதல்",
@@ -2104,13 +2296,17 @@
          "w": "வயிற்றிலடித்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 110",
-         "id": "TL-HTL-0162"
+         "id": "TL-HTL-0162",
+         "meaning_en": "to deprive someone of their livelihood",
+         "en_draft": 1
         },
         {
          "w": "காதுகொடுத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "TL syllabus 2021, appendix 4 no. 95",
-         "id": "TL-HTL-0163"
+         "id": "TL-HTL-0163",
+         "meaning_en": "to lend an ear; to listen",
+         "en_draft": 1
         }
        ]
       },

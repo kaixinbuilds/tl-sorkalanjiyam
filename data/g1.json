@@ -42,14 +42,18 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0001",
-         "meaning": "எதிலும் அவசரம்"
+         "meaning": "எதிலும் அவசரம்",
+         "meaning_en": "an impatient person who rushes everything",
+         "en_draft": 1
         },
         {
          "w": "ஆறப்போடுதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0002",
-         "meaning": "தள்ளிப்போடுதல்"
+         "meaning": "தள்ளிப்போடுதல்",
+         "meaning_en": "to put off; to postpone",
+         "en_draft": 1
         }
        ]
       }
@@ -80,20 +84,26 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0008",
-         "meaning": "அவசரமாக"
+         "meaning": "அவசரமாக",
+         "meaning_en": "in a great hurry",
+         "en_draft": 1
         },
         {
          "w": "ஆற அமர",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0010",
-         "meaning": "நிதானமாக"
+         "meaning": "நிதானமாக",
+         "meaning_en": "calmly and unhurriedly",
+         "en_draft": 1
         },
         {
          "w": "பேரும் புகழும்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0013"
+         "id": "TL-G1-0013",
+         "meaning_en": "name and fame; renown",
+         "en_draft": 1
         }
        ]
       },
@@ -105,7 +115,9 @@
          "w": "தை பிறந்தால் வழி பிறக்கும்",
          "type": "பழமொழி",
          "src": "CPDD teacher guide (quoted in a lesson)",
-         "id": "TL-G1-0014"
+         "id": "TL-G1-0014",
+         "meaning_en": "a new season brings new hope and solutions",
+         "en_draft": 1
         }
        ]
       }
@@ -136,14 +148,18 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0003",
-         "meaning": "மற்றவர் மகிழப் பேசுதல் / ஏமாற்றுதல்"
+         "meaning": "மற்றவர் மகிழப் பேசுதல் / ஏமாற்றுதல்",
+         "meaning_en": "to speak sweetly to please or deceive",
+         "en_draft": 1
         },
         {
          "w": "உச்சிகுளிர்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0004",
-         "meaning": "மகிழ்ச்சியடைதல்"
+         "meaning": "மகிழ்ச்சியடைதல்",
+         "meaning_en": "to be overjoyed",
+         "en_draft": 1
         }
        ]
       }
@@ -174,14 +190,18 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0007",
-         "meaning": "மரியாதையாக நடந்துகொள்ளுதல்"
+         "meaning": "மரியாதையாக நடந்துகொள்ளுதல்",
+         "meaning_en": "humble and well-mannered behaviour",
+         "en_draft": 1
         },
         {
          "w": "ஆடாமல் அசையாமல்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0009",
-         "meaning": "நிலையாக, சிலைபோல நிற்றல்"
+         "meaning": "நிலையாக, சிலைபோல நிற்றல்",
+         "meaning_en": "perfectly still, like a statue",
+         "en_draft": 1
         }
        ]
       }
@@ -212,14 +232,18 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0005",
-         "meaning": "பிடிவாதம்"
+         "meaning": "பிடிவாதம்",
+         "meaning_en": "to stubbornly insist on something",
+         "en_draft": 1
         },
         {
          "w": "ஓட்டம் பிடித்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0006",
-         "meaning": "தப்பித்தல்"
+         "meaning": "தப்பித்தல்",
+         "meaning_en": "to run away; to flee",
+         "en_draft": 1
         }
        ]
       }
@@ -250,14 +274,18 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0011",
-         "meaning": "கருணை"
+         "meaning": "கருணை",
+         "meaning_en": "compassion and mercy",
+         "en_draft": 1
         },
         {
          "w": "ஏழை எளியவர்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0012",
-         "meaning": "வறுமையில் வாடுபவர்"
+         "meaning": "வறுமையில் வாடுபவர்",
+         "meaning_en": "the poor and needy",
+         "en_draft": 1
         }
        ]
       }
@@ -813,13 +841,17 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0074",
-         "meaning": "கட்டுப்பாடு"
+         "meaning": "கட்டுப்பாடு",
+         "meaning_en": "rules and regulations",
+         "en_draft": 1
         },
         {
          "w": "பேரும் புகழும்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0013"
+         "id": "TL-G1-0013",
+         "meaning_en": "name and fame; renown",
+         "en_draft": 1
         }
        ]
       }
@@ -850,28 +882,36 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0065",
-         "meaning": "சந்தோஷமாக) அரட்டையடித்தல்"
+         "meaning": "சந்தோஷமாக) அரட்டையடித்தல்",
+         "meaning_en": "to chatter and make merry noisily",
+         "en_draft": 1
         },
         {
          "w": "சிட்டாய்ப் பறத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0066",
-         "meaning": "விரைவாகச் செல்லுதல்"
+         "meaning": "விரைவாகச் செல்லுதல்",
+         "meaning_en": "to dash off quickly",
+         "en_draft": 1
         },
         {
          "w": "செவிசாய்த்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0067",
-         "meaning": "கவனமாகக் கேட்டல்"
+         "meaning": "கவனமாகக் கேட்டல்",
+         "meaning_en": "to listen attentively",
+         "en_draft": 1
         },
         {
          "w": "ஓட்டம் பிடித்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0006",
-         "meaning": "தப்பித்தல்"
+         "meaning": "தப்பித்தல்",
+         "meaning_en": "to run away; to flee",
+         "en_draft": 1
         }
        ]
       }
@@ -902,7 +942,9 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0075",
-         "meaning": "பசுமையான செடிகொடிகள்"
+         "meaning": "பசுமையான செடிகொடிகள்",
+         "meaning_en": "green crops and plants",
+         "en_draft": 1
         }
        ]
       }
@@ -933,21 +975,27 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0068",
-         "meaning": "பொறுப்பை ஏற்றுக்கொள்ளாமை"
+         "meaning": "பொறுப்பை ஏற்றுக்கொள்ளாமை",
+         "meaning_en": "to shirk responsibility",
+         "en_draft": 1
         },
         {
          "w": "தட்டிக் கேட்டல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0069",
-         "meaning": "கண்டித்தல்"
+         "meaning": "கண்டித்தல்",
+         "meaning_en": "to question or reprimand wrongdoing",
+         "en_draft": 1
         },
         {
          "w": "தட்டிக் கொடுத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0070",
-         "meaning": "பாராட்டுதல்"
+         "meaning": "பாராட்டுதல்",
+         "meaning_en": "to pat on the back; to praise",
+         "en_draft": 1
         }
        ]
       }
@@ -978,14 +1026,18 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0076",
-         "meaning": "தொடர்ந்து பின்பற்றப்படும் பழக்கம்"
+         "meaning": "தொடர்ந்து பின்பற்றப்படும் பழக்கம்",
+         "meaning_en": "customs and habits",
+         "en_draft": 1
         },
         {
          "w": "மேளதாளம்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0077",
-         "meaning": "இசை (சந்தோஷம்"
+         "meaning": "இசை (சந்தோஷம்",
+         "meaning_en": "festive music; celebration",
+         "en_draft": 1
         }
        ]
       }
@@ -1016,21 +1068,27 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0071",
-         "meaning": "அபகரித்தல்"
+         "meaning": "அபகரித்தல்",
+         "meaning_en": "to snatch away; to seize",
+         "en_draft": 1
         },
         {
          "w": "வாயைக் கட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0072",
-         "meaning": "உணவு முறையில் கட்டுப்பாடு"
+         "meaning": "உணவு முறையில் கட்டுப்பாடு",
+         "meaning_en": "to control one's diet",
+         "en_draft": 1
         },
         {
          "w": "வாலாட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0073",
-         "meaning": "சேட்டை செய்தல்"
+         "meaning": "சேட்டை செய்தல்",
+         "meaning_en": "to make mischief",
+         "en_draft": 1
         }
        ]
       }
@@ -1067,21 +1125,27 @@
          "w": "கைவிரித்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0078"
+         "id": "TL-G1-0078",
+         "meaning_en": "to refuse help; to say one cannot help",
+         "en_draft": 1
         },
         {
          "w": "கையைக் கடித்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0079",
-         "meaning": "நஷ்டமடைதல்"
+         "meaning": "நஷ்டமடைதல்",
+         "meaning_en": "to suffer a loss",
+         "en_draft": 1
         },
         {
          "w": "கைகொடுத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0087",
-         "meaning": "உதவி செய்தல்"
+         "meaning": "உதவி செய்தல்",
+         "meaning_en": "to lend a helping hand",
+         "en_draft": 1
         }
        ]
       }
@@ -1112,20 +1176,26 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0090",
-         "meaning": "தாறுமாறாக / ஒழுங்கில்லாமல்"
+         "meaning": "தாறுமாறாக / ஒழுங்கில்லாமல்",
+         "meaning_en": "haphazardly; criss-crossing in disorder",
+         "en_draft": 1
         },
         {
          "w": "ஏனோ தானோ",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0093"
+         "id": "TL-G1-0093",
+         "meaning_en": "carelessly; half-heartedly",
+         "en_draft": 1
         },
         {
          "w": "ஒட்டி உலர்ந்து",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0095",
-         "meaning": "வற்றி / மெலிந்து"
+         "meaning": "வற்றி / மெலிந்து",
+         "meaning_en": "shrivelled and emaciated",
+         "en_draft": 1
         }
        ]
       }
@@ -1155,20 +1225,26 @@
          "w": "சொல்லிக் காட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0080"
+         "id": "TL-G1-0080",
+         "meaning_en": "to keep reminding someone of a favour done",
+         "en_draft": 1
         },
         {
          "w": "தலையாட்டுதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0081"
+         "id": "TL-G1-0081",
+         "meaning_en": "to agree blindly; to nod along",
+         "en_draft": 1
         },
         {
          "w": "தலையிடுதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0082",
-         "meaning": "ஒரு காரியத்தில் ஈடுபடுதல்"
+         "meaning": "ஒரு காரியத்தில் ஈடுபடுதல்",
+         "meaning_en": "to get involved; to interfere",
+         "en_draft": 1
         }
        ]
       }
@@ -1198,19 +1274,25 @@
          "w": "பேரும் புகழும்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0013"
+         "id": "TL-G1-0013",
+         "meaning_en": "name and fame; renown",
+         "en_draft": 1
         },
         {
          "w": "ஊண் உறக்கம்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0091"
+         "id": "TL-G1-0091",
+         "meaning_en": "food and sleep; basic needs",
+         "en_draft": 1
         },
         {
          "w": "ஓய்வு ஒழிச்சல்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0097"
+         "id": "TL-G1-0097",
+         "meaning_en": "rest and respite",
+         "en_draft": 1
         }
        ]
       }
@@ -1241,20 +1323,26 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0083",
-         "meaning": "இல்லாததைச் சொல்லுதல்"
+         "meaning": "இல்லாததைச் சொல்லுதல்",
+         "meaning_en": "to make up false stories",
+         "en_draft": 1
         },
         {
          "w": "காதுகுத்துதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0085",
-         "meaning": "ஏமாற்றுதல்"
+         "meaning": "ஏமாற்றுதல்",
+         "meaning_en": "to fool; to deceive",
+         "en_draft": 1
         },
         {
          "w": "அள்ளிக் கொடுத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0089"
+         "id": "TL-G1-0089",
+         "meaning_en": "to give generously",
+         "en_draft": 1
         }
        ]
       }
@@ -1284,20 +1372,26 @@
          "w": "வற்றி வறண்டு",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0092"
+         "id": "TL-G1-0092",
+         "meaning_en": "dried up and parched",
+         "en_draft": 1
         },
         {
          "w": "வாடி வதங்கி",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0094"
+         "id": "TL-G1-0094",
+         "meaning_en": "withered and worn out",
+         "en_draft": 1
         },
         {
          "w": "வாட்டசாட்டம்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0096",
-         "meaning": "நல்ல உடலமைப்பு"
+         "meaning": "நல்ல உடலமைப்பு",
+         "meaning_en": "a well-built physique",
+         "en_draft": 1
         }
        ]
       }
@@ -1328,19 +1422,25 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0084",
-         "meaning": "விரைவாகச் செய்தல்/ அதிக முயற்சி செய்தல்"
+         "meaning": "விரைவாகச் செய்தல்/ அதிக முயற்சி செய்தல்",
+         "meaning_en": "to work non-stop like a spinning top",
+         "en_draft": 1
         },
         {
          "w": "மனந்திறத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0086"
+         "id": "TL-G1-0086",
+         "meaning_en": "to open one's heart; to speak frankly",
+         "en_draft": 1
         },
         {
          "w": "மெய்ம்மறத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0088"
+         "id": "TL-G1-0088",
+         "meaning_en": "to be lost in rapture; to be entranced",
+         "en_draft": 1
         }
        ]
       }
@@ -1377,20 +1477,26 @@
          "w": "நோட்டம் பார்த்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0098"
+         "id": "TL-G1-0098",
+         "meaning_en": "to observe secretly; to scout out",
+         "en_draft": 1
         },
         {
          "w": "பின்வாங்குதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0099",
-         "meaning": "திரும்பப் பெறுதல்"
+         "meaning": "திரும்பப் பெறுதல்",
+         "meaning_en": "to back out; to withdraw",
+         "en_draft": 1
         },
         {
          "w": "மனக்கோட்டை",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0100"
+         "id": "TL-G1-0100",
+         "meaning_en": "castles in the air; daydreams",
+         "en_draft": 1
         }
        ]
       }
@@ -1421,26 +1527,34 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0107",
-         "meaning": "தேவையற்ற சத்தம்"
+         "meaning": "தேவையற்ற சத்தம்",
+         "meaning_en": "uproar and commotion",
+         "en_draft": 1
         },
         {
          "w": "ஊரும் பேரும்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0108",
-         "meaning": "அறிமுகம் / தெரிந்த"
+         "meaning": "அறிமுகம் / தெரிந்த",
+         "meaning_en": "one's identity and background; well known",
+         "en_draft": 1
         },
         {
          "w": "கண்டதையும் கேட்டதையும்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0111"
+         "id": "TL-G1-0111",
+         "meaning_en": "anything and everything, indiscriminately",
+         "en_draft": 1
         },
         {
          "w": "ஆடை அணி",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0113"
+         "id": "TL-G1-0113",
+         "meaning_en": "clothes and ornaments",
+         "en_draft": 1
         }
        ]
       }
@@ -1471,21 +1585,27 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0101",
-         "meaning": "அதிகம் (வீண்) செலவு செய்தல்"
+         "meaning": "அதிகம் (வீண்) செலவு செய்தல்",
+         "meaning_en": "to spend lavishly; to squander",
+         "en_draft": 1
         },
         {
          "w": "இடங்கொடுத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0102",
-         "meaning": "வழி விடுதல்/ செல்லம் கொடுத்தல்"
+         "meaning": "வழி விடுதல்/ செல்லம் கொடுத்தல்",
+         "meaning_en": "to give way; to pamper or indulge",
+         "en_draft": 1
         },
         {
          "w": "இடித்துரைத்தல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0103",
-         "meaning": "கண்டித்து அறிவுரை கூறுதல்"
+         "meaning": "கண்டித்து அறிவுரை கூறுதல்",
+         "meaning_en": "to rebuke and advise",
+         "en_draft": 1
         }
        ]
       }
@@ -1515,7 +1635,9 @@
          "w": "மேடு பள்ளம்",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0112"
+         "id": "TL-G1-0112",
+         "meaning_en": "ups and downs",
+         "en_draft": 1
         }
        ]
       }
@@ -1546,20 +1668,26 @@
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0104",
-         "meaning": "பிளவு படுதல் / அதிக சத்தமிடுதல்"
+         "meaning": "பிளவு படுதல் / அதிக சத்தமிடுதல்",
+         "meaning_en": "to be split apart; to be in uproar",
+         "en_draft": 1
         },
         {
          "w": "எடுத்தெறிதல்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
-         "id": "TL-G1-0105"
+         "id": "TL-G1-0105",
+         "meaning_en": "to speak rudely or dismissively",
+         "en_draft": 1
         },
         {
          "w": "கண்மூடித்தனம்",
          "type": "மரபுத்தொடர்",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0106",
-         "meaning": "குருட்டுத்தனம்/ சிந்திக்காமல் செயல்படுதல்"
+         "meaning": "குருட்டுத்தனம்/ சிந்திக்காமல் செயல்படுதல்",
+         "meaning_en": "blind, thoughtless action",
+         "en_draft": 1
         }
        ]
       }
@@ -1590,14 +1718,18 @@
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0109",
-         "meaning": "எதிர்மறை / நேர்மாறாக"
+         "meaning": "எதிர்மறை / நேர்மாறாக",
+         "meaning_en": "opposite; contrary",
+         "en_draft": 1
         },
         {
          "w": "ஏட்டிக்குப் போட்டி",
          "type": "இணைமொழி",
          "src": "CPDD teacher guide (G1); item is on the syllabus list for other courses",
          "id": "TL-G1-0110",
-         "meaning": "எதிர்மறை / எதிர்த்துப் பேசுதல்"
+         "meaning": "எதிர்மறை / எதிர்த்துப் பேசுதல்",
+         "meaning_en": "contrarily; always arguing back",
+         "en_draft": 1
         }
        ]
       }
